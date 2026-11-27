@@ -840,9 +840,9 @@ object Com {
     }
     object Tools {
       val desugar_jdk_libs = "com.android.tools" d "desugar_jdk_libs" w "2.1.5"
-      val r8 = "com.android.tools" d "r8" w "9.5.33" w "9.6.0-alpha15"
+      val r8 = "com.android.tools" d "r8" w "9.5.34" w "9.6.0-alpha15"
       object Build {
-        val gradle = "com.android.tools.build" d "gradle" w "2.3.0" w "9.5.3" w "9.6.0-alpha06"
+        val gradle = "com.android.tools.build" d "gradle" w "2.3.0" w "9.5.3" w "9.6.0-alpha07"
       }
     }
   }
@@ -1700,7 +1700,7 @@ object Org {
       val junit_platform_commons = "org.junit.platform" d "junit-platform-commons" w "6.1.3" w "6.2.0-M1"
       val junit_platform_engine = "org.junit.platform" d "junit-platform-engine" w "6.1.3" w "6.2.0-M1"
       val junit_platform_launcher = "org.junit.platform" d "junit-platform-launcher" w "6.1.3" w "6.2.0-M1"
-      val junit_platform_runner = "org.junit.platform" d "junit-platform-runner" w "1.14.4"
+      val junit_platform_runner = "org.junit.platform" d "junit-platform-runner" w "1.14.5"
     }
   }
   object JetBrains {
@@ -1887,7 +1887,7 @@ object Org {
       val atomicfu_js = "org.jetbrains.kotlinx" d "atomicfu-js" w "0.33.0"
       val atomicfu_jvm = "org.jetbrains.kotlinx" d "atomicfu-jvm" w "0.33.0"
       val atomicfu_wasm_js = "org.jetbrains.kotlinx" d "atomicfu-wasm-js" w "0.33.0"
-      val browser_wasm_js = "org.jetbrains.kotlinx" d "kotlinx-browser-wasm-js" w "0.6.0"
+      val browser_wasm_js = "org.jetbrains.kotlinx" d "kotlinx-browser-wasm-js" w "0.6.1"
       val cli = "org.jetbrains.kotlinx" d "kotlinx-cli" w "0.3.6"
       val collections_immutable = "org.jetbrains.kotlinx" d "kotlinx-collections-immutable" w "0.5.2"
       val collections_immutable_jvm = "org.jetbrains.kotlinx" d "kotlinx-collections-immutable-jvm" w "0.5.2"
@@ -2013,11 +2013,11 @@ object Org {
     }
   }
   object Mockito {
-    val android = "org.mockito" d "mockito-android" w "5.24.0"
-    val core = "org.mockito" d "mockito-core" w "5.24.0"
-    val errorprone = "org.mockito" d "mockito-errorprone" w "5.24.0"
+    val android = "org.mockito" d "mockito-android" w "5.25.0"
+    val core = "org.mockito" d "mockito-core" w "5.25.0"
+    val errorprone = "org.mockito" d "mockito-errorprone" w "5.25.0"
     val inline = "org.mockito" d "mockito-inline" w "5.2.0"
-    val junit_jupiter = "org.mockito" d "mockito-junit-jupiter" w "5.24.0"
+    val junit_jupiter = "org.mockito" d "mockito-junit-jupiter" w "5.25.0"
     object Kotlin {
       val mockito_kotlin = "org.mockito.kotlin" d "mockito-kotlin" w "6.4.0"
     }
