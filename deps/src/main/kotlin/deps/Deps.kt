@@ -294,14 +294,14 @@ object AndroidX {
     val autofill = "androidx.autofill" d "autofill" w "1.3.0"
   }
   object Benchmark {
-    val common = "androidx.benchmark" d "benchmark-common" w "1.5.0" w "1.6.0-alpha02"
-    val gradle_plugin = "androidx.benchmark" d "benchmark-gradle-plugin" w "1.5.0" w "1.6.0-alpha02"
-    val junit4 = "androidx.benchmark" d "benchmark-junit4" w "1.5.0" w "1.6.0-alpha02"
-    val macro = "androidx.benchmark" d "benchmark-macro" w "1.5.0" w "1.6.0-alpha02"
-    val macro_junit4 = "androidx.benchmark" d "benchmark-macro-junit4" w "1.5.0" w "1.6.0-alpha02"
+    val common = "androidx.benchmark" d "benchmark-common" w "1.5.0" w "1.6.0-alpha03"
+    val gradle_plugin = "androidx.benchmark" d "benchmark-gradle-plugin" w "1.5.0" w "1.6.0-alpha03"
+    val junit4 = "androidx.benchmark" d "benchmark-junit4" w "1.5.0" w "1.6.0-alpha03"
+    val macro = "androidx.benchmark" d "benchmark-macro" w "1.5.0" w "1.6.0-alpha03"
+    val macro_junit4 = "androidx.benchmark" d "benchmark-macro-junit4" w "1.5.0" w "1.6.0-alpha03"
   }
   object Biometric {
-    val biometric = "androidx.biometric" d "biometric" w "1.1.0" w "1.4.0-rc01"
+    val biometric = "androidx.biometric" d "biometric" w "1.4.0"
     val ktx = "androidx.biometric" d "biometric-ktx" w "1.4.0-alpha02"
   }
   object Browser {
@@ -332,53 +332,53 @@ object AndroidX {
     val ktx = "androidx.collection" d "collection-ktx" w "1.7.0"
   }
   object Compose {
-    val bom = "androidx.compose" d "compose-bom" w "2026.11.01"
+    val bom = "androidx.compose" d "compose-bom" w "2026.12.00"
     object Animation {
-      val animation = "androidx.compose.animation" d "animation" w "1.13.0" w "1.14.0-alpha01"
-      val core = "androidx.compose.animation" d "animation-core" w "1.13.0" w "1.14.0-alpha01"
-      val graphics = "androidx.compose.animation" d "animation-graphics" w "1.13.0" w "1.14.0-alpha01"
+      val animation = "androidx.compose.animation" d "animation" w "1.13.1" w "1.14.0-alpha02"
+      val core = "androidx.compose.animation" d "animation-core" w "1.13.1" w "1.14.0-alpha02"
+      val graphics = "androidx.compose.animation" d "animation-graphics" w "1.13.1" w "1.14.0-alpha02"
     }
     object Compiler {
       val compiler = "androidx.compose.compiler" d "compiler" w "1.5.15"
     }
     object Foundation {
-      val foundation = "androidx.compose.foundation" d "foundation" w "1.13.0" w "1.14.0-alpha01"
-      val layout = "androidx.compose.foundation" d "foundation-layout" w "1.13.0" w "1.14.0-alpha01"
+      val foundation = "androidx.compose.foundation" d "foundation" w "1.13.1" w "1.14.0-alpha02"
+      val layout = "androidx.compose.foundation" d "foundation-layout" w "1.13.1" w "1.14.0-alpha02"
     }
     object Material {
       val icons_core = "androidx.compose.material" d "material-icons-core" w "1.7.8"
       val icons_extended = "androidx.compose.material" d "material-icons-extended" w "1.7.8"
-      val material = "androidx.compose.material" d "material" w "1.13.0" w "1.14.0-alpha01"
-      val ripple = "androidx.compose.material" d "material-ripple" w "1.13.0" w "1.14.0-alpha01"
+      val material = "androidx.compose.material" d "material" w "1.13.1" w "1.14.0-alpha02"
+      val ripple = "androidx.compose.material" d "material-ripple" w "1.13.1" w "1.14.0-alpha02"
     }
     object Material3 {
-      val material3 = "androidx.compose.material3" d "material3" w "1.5.0" w "1.6.0-alpha01"
-      val window_size_class = "androidx.compose.material3" d "material3-window-size-class" w "1.5.0" w "1.6.0-alpha01"
+      val material3 = "androidx.compose.material3" d "material3" w "1.5.0" w "1.6.0-alpha02"
+      val window_size_class = "androidx.compose.material3" d "material3-window-size-class" w "1.5.0" w "1.6.0-alpha02"
     }
     object Runtime {
       val dispatch = "androidx.compose.runtime" d "runtime-dispatch" w "1.0.0-alpha12"
-      val livedata = "androidx.compose.runtime" d "runtime-livedata" w "1.13.0" w "1.14.0-alpha01"
-      val runtime = "androidx.compose.runtime" d "runtime" w "1.13.0" w "1.14.0-alpha01"
-      val rxjava2 = "androidx.compose.runtime" d "runtime-rxjava2" w "1.13.0" w "1.14.0-alpha01"
-      val rxjava3 = "androidx.compose.runtime" d "runtime-rxjava3" w "1.13.0" w "1.14.0-alpha01"
-      val saveable = "androidx.compose.runtime" d "runtime-saveable" w "1.13.0" w "1.14.0-alpha01"
-      val tracing = "androidx.compose.runtime" d "runtime-tracing" w "1.13.0" w "1.14.0-alpha01"
+      val livedata = "androidx.compose.runtime" d "runtime-livedata" w "1.13.1" w "1.14.0-alpha02"
+      val runtime = "androidx.compose.runtime" d "runtime" w "1.13.1" w "1.14.0-alpha02"
+      val rxjava2 = "androidx.compose.runtime" d "runtime-rxjava2" w "1.13.1" w "1.14.0-alpha02"
+      val rxjava3 = "androidx.compose.runtime" d "runtime-rxjava3" w "1.13.1" w "1.14.0-alpha02"
+      val saveable = "androidx.compose.runtime" d "runtime-saveable" w "1.13.1" w "1.14.0-alpha02"
+      val tracing = "androidx.compose.runtime" d "runtime-tracing" w "1.13.1" w "1.14.0-alpha02"
     }
     object Ui {
-      val geometry = "androidx.compose.ui" d "ui-geometry" w "1.13.0" w "1.14.0-alpha01"
-      val graphics = "androidx.compose.ui" d "ui-graphics" w "1.13.0" w "1.14.0-alpha01"
-      val test = "androidx.compose.ui" d "ui-test" w "1.13.0" w "1.14.0-alpha01"
-      val test_junit4 = "androidx.compose.ui" d "ui-test-junit4" w "1.13.0" w "1.14.0-alpha01"
-      val test_manifest = "androidx.compose.ui" d "ui-test-manifest" w "1.13.0" w "1.14.0-alpha01"
-      val text = "androidx.compose.ui" d "ui-text" w "1.13.0" w "1.14.0-alpha01"
-      val text_google_fonts = "androidx.compose.ui" d "ui-text-google-fonts" w "1.13.0" w "1.14.0-alpha01"
-      val tooling = "androidx.compose.ui" d "ui-tooling" w "1.13.0" w "1.14.0-alpha01"
-      val tooling_data = "androidx.compose.ui" d "ui-tooling-data" w "1.13.0" w "1.14.0-alpha01"
-      val tooling_preview = "androidx.compose.ui" d "ui-tooling-preview" w "1.13.0" w "1.14.0-alpha01"
-      val ui = "androidx.compose.ui" d "ui" w "1.13.0" w "1.14.0-alpha01"
-      val unit = "androidx.compose.ui" d "ui-unit" w "1.13.0" w "1.14.0-alpha01"
-      val util = "androidx.compose.ui" d "ui-util" w "1.13.0" w "1.14.0-alpha01"
-      val viewbinding = "androidx.compose.ui" d "ui-viewbinding" w "1.13.0" w "1.14.0-alpha01"
+      val geometry = "androidx.compose.ui" d "ui-geometry" w "1.13.1" w "1.14.0-alpha02"
+      val graphics = "androidx.compose.ui" d "ui-graphics" w "1.13.1" w "1.14.0-alpha02"
+      val test = "androidx.compose.ui" d "ui-test" w "1.13.1" w "1.14.0-alpha02"
+      val test_junit4 = "androidx.compose.ui" d "ui-test-junit4" w "1.13.1" w "1.14.0-alpha02"
+      val test_manifest = "androidx.compose.ui" d "ui-test-manifest" w "1.13.1" w "1.14.0-alpha02"
+      val text = "androidx.compose.ui" d "ui-text" w "1.13.1" w "1.14.0-alpha02"
+      val text_google_fonts = "androidx.compose.ui" d "ui-text-google-fonts" w "1.13.1" w "1.14.0-alpha02"
+      val tooling = "androidx.compose.ui" d "ui-tooling" w "1.13.1" w "1.14.0-alpha02"
+      val tooling_data = "androidx.compose.ui" d "ui-tooling-data" w "1.13.1" w "1.14.0-alpha02"
+      val tooling_preview = "androidx.compose.ui" d "ui-tooling-preview" w "1.13.1" w "1.14.0-alpha02"
+      val ui = "androidx.compose.ui" d "ui" w "1.13.1" w "1.14.0-alpha02"
+      val unit = "androidx.compose.ui" d "ui-unit" w "1.13.1" w "1.14.0-alpha02"
+      val util = "androidx.compose.ui" d "ui-util" w "1.13.1" w "1.14.0-alpha02"
+      val viewbinding = "androidx.compose.ui" d "ui-viewbinding" w "1.13.1" w "1.14.0-alpha02"
     }
   }
   object Concurrent {
@@ -393,14 +393,14 @@ object AndroidX {
     val contentpager = "androidx.contentpager" d "contentpager" w "1.0.0"
   }
   object CoordinatorLayout {
-    val coordinatorlayout = "androidx.coordinatorlayout" d "coordinatorlayout" w "1.3.0" w "1.4.0-beta01"
+    val coordinatorlayout = "androidx.coordinatorlayout" d "coordinatorlayout" w "1.3.0" w "1.4.0-rc01"
   }
   object Core {
     val animation = "androidx.core" d "core-animation" w "1.0.0"
     val animation_testing = "androidx.core" d "core-animation-testing" w "1.0.0"
-    val core = "androidx.core" d "core" w "1.19.1" w "1.20.0-alpha01"
+    val core = "androidx.core" d "core" w "1.19.1" w "1.20.0-rc01"
     val google_shortcuts = "androidx.core" d "core-google-shortcuts" w "1.1.0" w "1.2.0-alpha01"
-    val ktx = "androidx.core" d "core-ktx" w "1.19.1" w "1.20.0-alpha01"
+    val ktx = "androidx.core" d "core-ktx" w "1.19.1" w "1.20.0-rc01"
     val performance = "androidx.core" d "core-performance" w "1.0.0"
     val remoteviews = "androidx.core" d "core-remoteviews" w "1.1.0"
     val role = "androidx.core" d "core-role" w "1.1.0"
@@ -438,8 +438,8 @@ object AndroidX {
     val drawerlayout = "androidx.drawerlayout" d "drawerlayout" w "1.2.0"
   }
   object DynamicAnimation {
-    val dynamicanimation = "androidx.dynamicanimation" d "dynamicanimation" w "1.1.0"
-    val ktx = "androidx.dynamicanimation" d "dynamicanimation-ktx" w "1.1.0"
+    val dynamicanimation = "androidx.dynamicanimation" d "dynamicanimation" w "1.1.0" w "1.2.0-alpha01"
+    val ktx = "androidx.dynamicanimation" d "dynamicanimation-ktx" w "1.1.0" w "1.2.0-alpha01"
   }
   object Emoji {
     val appcompat = "androidx.emoji" d "emoji-appcompat" w "1.2.0"
@@ -514,24 +514,24 @@ object AndroidX {
     val tab = "androidx.leanback" d "leanback-tab" w "1.1.0"
   }
   object Lifecycle {
-    val common = "androidx.lifecycle" d "lifecycle-common" w "2.11.1" w "2.12.0-alpha06"
-    val common_java8 = "androidx.lifecycle" d "lifecycle-common-java8" w "2.11.1" w "2.12.0-alpha06"
-    val compiler = "androidx.lifecycle" d "lifecycle-compiler" w "2.11.1" w "2.12.0-alpha06"
+    val common = "androidx.lifecycle" d "lifecycle-common" w "2.11.1" w "2.12.0-alpha07"
+    val common_java8 = "androidx.lifecycle" d "lifecycle-common-java8" w "2.11.1" w "2.12.0-alpha07"
+    val compiler = "androidx.lifecycle" d "lifecycle-compiler" w "2.11.1" w "2.12.0-alpha07"
     val extensions = "androidx.lifecycle" d "lifecycle-extensions" w "2.2.0"
-    val livedata = "androidx.lifecycle" d "lifecycle-livedata" w "2.11.1" w "2.12.0-alpha06"
-    val livedata_ktx = "androidx.lifecycle" d "lifecycle-livedata-ktx" w "2.11.1" w "2.12.0-alpha06"
-    val process = "androidx.lifecycle" d "lifecycle-process" w "2.11.1" w "2.12.0-alpha06"
-    val reactivestreams = "androidx.lifecycle" d "lifecycle-reactivestreams" w "2.11.1" w "2.12.0-alpha06"
-    val reactivestreams_ktx = "androidx.lifecycle" d "lifecycle-reactivestreams-ktx" w "2.11.1" w "2.12.0-alpha06"
-    val runtime = "androidx.lifecycle" d "lifecycle-runtime" w "2.11.1" w "2.12.0-alpha06"
-    val runtime_compose = "androidx.lifecycle" d "lifecycle-runtime-compose" w "2.11.1" w "2.12.0-alpha06"
-    val runtime_ktx = "androidx.lifecycle" d "lifecycle-runtime-ktx" w "2.11.1" w "2.12.0-alpha06"
-    val runtime_testing = "androidx.lifecycle" d "lifecycle-runtime-testing" w "2.11.1" w "2.12.0-alpha06"
-    val service = "androidx.lifecycle" d "lifecycle-service" w "2.11.1" w "2.12.0-alpha06"
-    val viewmodel = "androidx.lifecycle" d "lifecycle-viewmodel" w "2.11.1" w "2.12.0-alpha06"
-    val viewmodel_compose = "androidx.lifecycle" d "lifecycle-viewmodel-compose" w "2.11.1" w "2.12.0-alpha06"
-    val viewmodel_ktx = "androidx.lifecycle" d "lifecycle-viewmodel-ktx" w "2.11.1" w "2.12.0-alpha06"
-    val viewmodel_savedstate = "androidx.lifecycle" d "lifecycle-viewmodel-savedstate" w "2.11.1" w "2.12.0-alpha06"
+    val livedata = "androidx.lifecycle" d "lifecycle-livedata" w "2.11.1" w "2.12.0-alpha07"
+    val livedata_ktx = "androidx.lifecycle" d "lifecycle-livedata-ktx" w "2.11.1" w "2.12.0-alpha07"
+    val process = "androidx.lifecycle" d "lifecycle-process" w "2.11.1" w "2.12.0-alpha07"
+    val reactivestreams = "androidx.lifecycle" d "lifecycle-reactivestreams" w "2.11.1" w "2.12.0-alpha07"
+    val reactivestreams_ktx = "androidx.lifecycle" d "lifecycle-reactivestreams-ktx" w "2.11.1" w "2.12.0-alpha07"
+    val runtime = "androidx.lifecycle" d "lifecycle-runtime" w "2.11.1" w "2.12.0-alpha07"
+    val runtime_compose = "androidx.lifecycle" d "lifecycle-runtime-compose" w "2.11.1" w "2.12.0-alpha07"
+    val runtime_ktx = "androidx.lifecycle" d "lifecycle-runtime-ktx" w "2.11.1" w "2.12.0-alpha07"
+    val runtime_testing = "androidx.lifecycle" d "lifecycle-runtime-testing" w "2.11.1" w "2.12.0-alpha07"
+    val service = "androidx.lifecycle" d "lifecycle-service" w "2.11.1" w "2.12.0-alpha07"
+    val viewmodel = "androidx.lifecycle" d "lifecycle-viewmodel" w "2.11.1" w "2.12.0-alpha07"
+    val viewmodel_compose = "androidx.lifecycle" d "lifecycle-viewmodel-compose" w "2.11.1" w "2.12.0-alpha07"
+    val viewmodel_ktx = "androidx.lifecycle" d "lifecycle-viewmodel-ktx" w "2.11.1" w "2.12.0-alpha07"
+    val viewmodel_savedstate = "androidx.lifecycle" d "lifecycle-viewmodel-savedstate" w "2.11.1" w "2.12.0-alpha07"
   }
   object Loader {
     val loader = "androidx.loader" d "loader" w "1.2.0"
@@ -617,8 +617,8 @@ object AndroidX {
     val percentlayout = "androidx.percentlayout" d "percentlayout" w "1.0.0"
   }
   object Preference {
-    val ktx = "androidx.preference" d "preference-ktx" w "1.2.1"
-    val preference = "androidx.preference" d "preference" w "1.2.1"
+    val ktx = "androidx.preference" d "preference-ktx" w "1.2.1" w "1.3.0-alpha01"
+    val preference = "androidx.preference" d "preference" w "1.2.1" w "1.3.0-alpha01"
   }
   object Print {
     val print = "androidx.print" d "print" w "1.1.0"
@@ -649,8 +649,8 @@ object AndroidX {
     val testing = "androidx.room" d "room-testing" w "2.8.5"
   }
   object Savedstate {
-    val ktx = "androidx.savedstate" d "savedstate-ktx" w "1.5.0" w "1.6.0-alpha06"
-    val savedstate = "androidx.savedstate" d "savedstate" w "1.5.0" w "1.6.0-alpha06"
+    val ktx = "androidx.savedstate" d "savedstate-ktx" w "1.5.0" w "1.6.0-alpha07"
+    val savedstate = "androidx.savedstate" d "savedstate" w "1.5.0" w "1.6.0-alpha07"
   }
   object Security {
     val app_authenticator = "androidx.security" d "security-app-authenticator" w "1.0.0"
@@ -725,8 +725,8 @@ object AndroidX {
     val tracing = "androidx.tracing" d "tracing" w "2.0.5" w "2.1.0-alpha01"
   }
   object Transition {
-    val ktx = "androidx.transition" d "transition-ktx" w "1.7.2"
-    val transition = "androidx.transition" d "transition" w "1.7.2"
+    val ktx = "androidx.transition" d "transition-ktx" w "1.7.2" w "1.8.0-alpha01"
+    val transition = "androidx.transition" d "transition" w "1.7.2" w "1.8.0-alpha01"
   }
   object Tv {
     val foundation = "androidx.tv" d "tv-foundation" w "1.0.0"
@@ -752,14 +752,14 @@ object AndroidX {
   object Wear {
     val input = "androidx.wear" d "wear-input" w "1.2.0"
     val input_testing = "androidx.wear" d "wear-input-testing" w "1.2.0"
-    val ongoing = "androidx.wear" d "wear-ongoing" w "1.1.0"
+    val ongoing = "androidx.wear" d "wear-ongoing" w "1.1.1"
     val phone_interactions = "androidx.wear" d "wear-phone-interactions" w "1.1.1"
     val remote_interactions = "androidx.wear" d "wear-remote-interactions" w "1.2.0" w "1.3.0-rc01"
     val wear = "androidx.wear" d "wear" w "1.4.0"
     object Compose {
-      val foundation = "androidx.wear.compose" d "compose-foundation" w "1.7.2" w "1.8.0-alpha04"
-      val material = "androidx.wear.compose" d "compose-material" w "1.7.2" w "1.8.0-alpha04"
-      val navigation = "androidx.wear.compose" d "compose-navigation" w "1.7.2" w "1.8.0-alpha04"
+      val foundation = "androidx.wear.compose" d "compose-foundation" w "1.7.2" w "1.8.0-alpha05"
+      val material = "androidx.wear.compose" d "compose-material" w "1.7.2" w "1.8.0-alpha05"
+      val navigation = "androidx.wear.compose" d "compose-navigation" w "1.7.2" w "1.8.0-alpha05"
     }
     object Tiles {
       val material = "androidx.wear.tiles" d "tiles-material" w "1.6.2"
@@ -776,7 +776,7 @@ object AndroidX {
     }
   }
   object WebKit {
-    val webkit = "androidx.webkit" d "webkit" w "1.18.0" w "1.19.0-alpha02"
+    val webkit = "androidx.webkit" d "webkit" w "1.18.0" w "1.19.0-alpha03"
   }
   object Window {
     val java = "androidx.window" d "window-java" w "1.5.1" w "1.6.0-alpha05"
@@ -807,7 +807,7 @@ object App {
     }
     object Molecule {
       val gradle_plugin = "app.cash.molecule" d "molecule-gradle-plugin" w "1.4.3"
-      val runtime = "app.cash.molecule" d "molecule-runtime" w "2.2.0"
+      val runtime = "app.cash.molecule" d "molecule-runtime" w "2.3.0"
     }
     object Turbine {
       val turbine = "app.cash.turbine" d "turbine" w "1.2.1"
@@ -840,7 +840,7 @@ object Com {
     }
     object Tools {
       val desugar_jdk_libs = "com.android.tools" d "desugar_jdk_libs" w "2.1.5"
-      val r8 = "com.android.tools" d "r8" w "9.5.34" w "9.6.0-alpha16"
+      val r8 = "com.android.tools" d "r8" w "9.5.34" w "9.6.0-alpha17"
       object Build {
         val gradle = "com.android.tools.build" d "gradle" w "2.3.0" w "9.5.3" w "9.6.0-alpha07"
       }
@@ -1017,22 +1017,22 @@ object Com {
       }
     }
     object Dagger {
-      val android = "com.google.dagger" d "dagger-android" w "2.60.1"
-      val android_processor = "com.google.dagger" d "dagger-android-processor" w "2.60.1"
-      val android_support = "com.google.dagger" d "dagger-android-support" w "2.60.1"
-      val compiler = "com.google.dagger" d "dagger-compiler" w "2.60.1"
-      val dagger = "com.google.dagger" d "dagger" w "2.60.1"
-      val grpc_server = "com.google.dagger" d "dagger-grpc-server" w "2.60.1"
-      val grpc_server_annotations = "com.google.dagger" d "dagger-grpc-server-annotations" w "2.60.1"
-      val grpc_server_processor = "com.google.dagger" d "dagger-grpc-server-processor" w "2.60.1"
-      val gwt = "com.google.dagger" d "dagger-gwt" w "2.60.1"
-      val hilt_android = "com.google.dagger" d "hilt-android" w "2.60.1"
-      val hilt_android_compiler = "com.google.dagger" d "hilt-android-compiler" w "2.60.1"
-      val hilt_android_gradle_plugin = "com.google.dagger" d "hilt-android-gradle-plugin" w "2.60.1"
-      val hilt_android_testing = "com.google.dagger" d "hilt-android-testing" w "2.60.1"
-      val hilt_compiler = "com.google.dagger" d "hilt-compiler" w "2.60.1"
-      val producers = "com.google.dagger" d "dagger-producers" w "2.60.1"
-      val spi = "com.google.dagger" d "dagger-spi" w "2.60.1"
+      val android = "com.google.dagger" d "dagger-android" w "2.61"
+      val android_processor = "com.google.dagger" d "dagger-android-processor" w "2.61"
+      val android_support = "com.google.dagger" d "dagger-android-support" w "2.61"
+      val compiler = "com.google.dagger" d "dagger-compiler" w "2.61"
+      val dagger = "com.google.dagger" d "dagger" w "2.61"
+      val grpc_server = "com.google.dagger" d "dagger-grpc-server" w "2.61"
+      val grpc_server_annotations = "com.google.dagger" d "dagger-grpc-server-annotations" w "2.61"
+      val grpc_server_processor = "com.google.dagger" d "dagger-grpc-server-processor" w "2.61"
+      val gwt = "com.google.dagger" d "dagger-gwt" w "2.61"
+      val hilt_android = "com.google.dagger" d "hilt-android" w "2.61"
+      val hilt_android_compiler = "com.google.dagger" d "hilt-android-compiler" w "2.61"
+      val hilt_android_gradle_plugin = "com.google.dagger" d "hilt-android-gradle-plugin" w "2.61"
+      val hilt_android_testing = "com.google.dagger" d "hilt-android-testing" w "2.61"
+      val hilt_compiler = "com.google.dagger" d "hilt-compiler" w "2.61"
+      val producers = "com.google.dagger" d "dagger-producers" w "2.61"
+      val spi = "com.google.dagger" d "dagger-spi" w "2.61"
     }
     object Firebase {
       val analytics = "com.google.firebase" d "firebase-analytics" w "24.0.0"
@@ -1585,7 +1585,7 @@ object Io {
     }
     object RxJava3 {
       val rxandroid = "io.reactivex.rxjava3" d "rxandroid" w "3.0.2"
-      val rxjava = "io.reactivex.rxjava3" d "rxjava" w "3.1.12"
+      val rxjava = "io.reactivex.rxjava3" d "rxjava" w "3.1.12" w "3.1.13-RC2"
       val rxkotlin = "io.reactivex.rxjava3" d "rxkotlin" w "3.0.1"
     }
   }
@@ -1842,44 +1842,44 @@ object Org {
       val jdbc = "org.jetbrains.exposed" d "exposed-jdbc" w "1.6.1"
     }
     object Kotlin {
-      val allopen = "org.jetbrains.kotlin" d "kotlin-allopen" w "2.4.21" w "2.5.0-RC2"
+      val allopen = "org.jetbrains.kotlin" d "kotlin-allopen" w "2.5.0"
       val android_extensions_runtime = "org.jetbrains.kotlin" d "kotlin-android-extensions-runtime" w "2.2.10"
-      val atomicfu = "org.jetbrains.kotlin" d "atomicfu" w "2.4.21" w "2.5.0-RC2"
+      val atomicfu = "org.jetbrains.kotlin" d "atomicfu" w "2.5.0"
       val atomicfu_runtime = "org.jetbrains.kotlin" d "kotlin-atomicfu-runtime"
-      val bom = "org.jetbrains.kotlin" d "kotlin-bom" w "2.4.21" w "2.5.0-RC2"
-      val compiler = "org.jetbrains.kotlin" d "kotlin-compiler" w "2.4.21" w "2.5.0-RC2"
-      val compiler_embeddable = "org.jetbrains.kotlin" d "kotlin-compiler-embeddable" w "1.4.0-dev-withExperimentalGoogleExtensions-20200720" w "2.4.21" w "2.5.0-RC2"
-      val dom_api_compat = "org.jetbrains.kotlin" d "kotlin-dom-api-compat" w "2.4.21" w "2.5.0-RC2"
-      val gradle_plugin = "org.jetbrains.kotlin" d "kotlin-gradle-plugin" w "2.4.21" w "2.5.0-RC2"
-      val gradle_plugin_api = "org.jetbrains.kotlin" d "kotlin-gradle-plugin-api" w "2.4.21" w "2.5.0-RC2"
-      val js_plain_objects = "org.jetbrains.kotlin" d "kotlin-js-plain-objects" w "2.4.21" w "2.5.0-RC2"
-      val maven_plugin = "org.jetbrains.kotlin" d "kotlin-maven-plugin" w "2.4.21" w "2.5.0-RC2"
-      val parcelize_runtime = "org.jetbrains.kotlin" d "kotlin-parcelize-runtime" w "2.4.21" w "2.5.0-RC2"
-      val reflect = "org.jetbrains.kotlin" d "kotlin-reflect" w "2.4.21" w "2.5.0-RC2"
-      val script_runtime = "org.jetbrains.kotlin" d "kotlin-script-runtime" w "2.4.21" w "2.5.0-RC2"
-      val scripting_common = "org.jetbrains.kotlin" d "kotlin-scripting-common" w "2.4.21" w "2.5.0-RC2"
-      val scripting_compiler = "org.jetbrains.kotlin" d "kotlin-scripting-compiler" w "2.4.21" w "2.5.0-RC2"
-      val scripting_compiler_embeddable = "org.jetbrains.kotlin" d "kotlin-scripting-compiler-embeddable" w "2.4.21" w "2.5.0-RC2"
-      val scripting_jvm = "org.jetbrains.kotlin" d "kotlin-scripting-jvm" w "2.4.21" w "2.5.0-RC2"
-      val scripting_jvm_host = "org.jetbrains.kotlin" d "kotlin-scripting-jvm-host" w "2.4.21" w "2.5.0-RC2"
-      val serialization = "org.jetbrains.kotlin" d "kotlin-serialization" w "2.4.21" w "2.5.0-RC2"
-      val stdlib = "org.jetbrains.kotlin" d "kotlin-stdlib" w "2.4.21" w "2.5.0-RC2"
-      val stdlib_common = "org.jetbrains.kotlin" d "kotlin-stdlib-common" w "2.4.21" w "2.5.0-RC2"
-      val stdlib_jdk7 = "org.jetbrains.kotlin" d "kotlin-stdlib-jdk7" w "2.4.21" w "2.5.0-RC2"
-      val stdlib_jdk8 = "org.jetbrains.kotlin" d "kotlin-stdlib-jdk8" w "2.4.21" w "2.5.0-RC2"
-      val stdlib_js = "org.jetbrains.kotlin" d "kotlin-stdlib-js" w "2.4.21" w "2.5.0-RC2"
+      val bom = "org.jetbrains.kotlin" d "kotlin-bom" w "2.5.0"
+      val compiler = "org.jetbrains.kotlin" d "kotlin-compiler" w "2.5.0"
+      val compiler_embeddable = "org.jetbrains.kotlin" d "kotlin-compiler-embeddable" w "1.4.0-dev-withExperimentalGoogleExtensions-20200720" w "2.5.0"
+      val dom_api_compat = "org.jetbrains.kotlin" d "kotlin-dom-api-compat" w "2.5.0"
+      val gradle_plugin = "org.jetbrains.kotlin" d "kotlin-gradle-plugin" w "2.5.0"
+      val gradle_plugin_api = "org.jetbrains.kotlin" d "kotlin-gradle-plugin-api" w "2.5.0"
+      val js_plain_objects = "org.jetbrains.kotlin" d "kotlin-js-plain-objects" w "2.5.0"
+      val maven_plugin = "org.jetbrains.kotlin" d "kotlin-maven-plugin" w "2.5.0"
+      val parcelize_runtime = "org.jetbrains.kotlin" d "kotlin-parcelize-runtime" w "2.5.0"
+      val reflect = "org.jetbrains.kotlin" d "kotlin-reflect" w "2.5.0"
+      val script_runtime = "org.jetbrains.kotlin" d "kotlin-script-runtime" w "2.5.0"
+      val scripting_common = "org.jetbrains.kotlin" d "kotlin-scripting-common" w "2.5.0"
+      val scripting_compiler = "org.jetbrains.kotlin" d "kotlin-scripting-compiler" w "2.5.0"
+      val scripting_compiler_embeddable = "org.jetbrains.kotlin" d "kotlin-scripting-compiler-embeddable" w "2.5.0"
+      val scripting_jvm = "org.jetbrains.kotlin" d "kotlin-scripting-jvm" w "2.5.0"
+      val scripting_jvm_host = "org.jetbrains.kotlin" d "kotlin-scripting-jvm-host" w "2.5.0"
+      val serialization = "org.jetbrains.kotlin" d "kotlin-serialization" w "2.5.0"
+      val stdlib = "org.jetbrains.kotlin" d "kotlin-stdlib" w "2.5.0"
+      val stdlib_common = "org.jetbrains.kotlin" d "kotlin-stdlib-common" w "2.5.0"
+      val stdlib_jdk7 = "org.jetbrains.kotlin" d "kotlin-stdlib-jdk7" w "2.5.0"
+      val stdlib_jdk8 = "org.jetbrains.kotlin" d "kotlin-stdlib-jdk8" w "2.5.0"
+      val stdlib_js = "org.jetbrains.kotlin" d "kotlin-stdlib-js" w "2.5.0"
       val stdlib_wasm = "org.jetbrains.kotlin" d "kotlin-stdlib-wasm" w "1.9.10"
-      val stdlib_wasm_js = "org.jetbrains.kotlin" d "kotlin-stdlib-wasm-js" w "2.4.21" w "2.5.0-RC2"
-      val stdlib_wasm_wasi = "org.jetbrains.kotlin" d "kotlin-stdlib-wasm-wasi" w "2.4.21" w "2.5.0-RC2"
-      val test = "org.jetbrains.kotlin" d "kotlin-test" w "2.4.21" w "2.5.0-RC2"
-      val test_annotations_common = "org.jetbrains.kotlin" d "kotlin-test-annotations-common" w "2.4.21" w "2.5.0-RC2"
-      val test_common = "org.jetbrains.kotlin" d "kotlin-test-common" w "2.4.21" w "2.5.0-RC2"
-      val test_js = "org.jetbrains.kotlin" d "kotlin-test-js" w "2.4.21" w "2.5.0-RC2"
+      val stdlib_wasm_js = "org.jetbrains.kotlin" d "kotlin-stdlib-wasm-js" w "2.5.0"
+      val stdlib_wasm_wasi = "org.jetbrains.kotlin" d "kotlin-stdlib-wasm-wasi" w "2.5.0"
+      val test = "org.jetbrains.kotlin" d "kotlin-test" w "2.5.0"
+      val test_annotations_common = "org.jetbrains.kotlin" d "kotlin-test-annotations-common" w "2.5.0"
+      val test_common = "org.jetbrains.kotlin" d "kotlin-test-common" w "2.5.0"
+      val test_js = "org.jetbrains.kotlin" d "kotlin-test-js" w "2.5.0"
       val test_js_runner = "org.jetbrains.kotlin" d "kotlin-test-js-runner" w "2.0.21"
-      val test_junit = "org.jetbrains.kotlin" d "kotlin-test-junit" w "2.4.21" w "2.5.0-RC2"
-      val test_junit5 = "org.jetbrains.kotlin" d "kotlin-test-junit5" w "2.4.21" w "2.5.0-RC2"
-      val test_testng = "org.jetbrains.kotlin" d "kotlin-test-testng" w "2.4.21" w "2.5.0-RC2"
-      val test_wasm_js = "org.jetbrains.kotlin" d "kotlin-test-wasm-js" w "2.4.21" w "2.5.0-RC2"
+      val test_junit = "org.jetbrains.kotlin" d "kotlin-test-junit" w "2.5.0"
+      val test_junit5 = "org.jetbrains.kotlin" d "kotlin-test-junit5" w "2.5.0"
+      val test_testng = "org.jetbrains.kotlin" d "kotlin-test-testng" w "2.5.0"
+      val test_wasm_js = "org.jetbrains.kotlin" d "kotlin-test-wasm-js" w "2.5.0"
     }
     object KotlinX {
       val atomicfu = "org.jetbrains.kotlinx" d "atomicfu" w "0.33.0"
@@ -1911,10 +1911,10 @@ object Org {
       val coroutines_test = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test" w "1.11.0"
       val coroutines_test_js = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-js" w "1.11.0"
       val coroutines_test_jvm = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-jvm" w "1.11.0"
-      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "0.15.0" w "1.0.0-rc02"
-      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "0.15.0" w "1.0.0-rc02"
-      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "0.15.0" w "1.0.0-rc02"
-      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "0.15.0" w "1.0.0-rc02"
+      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0"
+      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0"
+      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0"
+      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0"
       val datetime = "org.jetbrains.kotlinx" d "kotlinx-datetime" w "0.8.0-0.6.x-compat"
       val datetime_js = "org.jetbrains.kotlinx" d "kotlinx-datetime-js" w "0.8.0-0.6.x-compat"
       val datetime_jvm = "org.jetbrains.kotlinx" d "kotlinx-datetime-jvm" w "0.8.0-0.6.x-compat"
