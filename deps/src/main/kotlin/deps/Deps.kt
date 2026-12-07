@@ -840,7 +840,7 @@ object Com {
     }
     object Tools {
       val desugar_jdk_libs = "com.android.tools" d "desugar_jdk_libs" w "2.1.5"
-      val r8 = "com.android.tools" d "r8" w "9.5.34" w "9.6.0-alpha17"
+      val r8 = "com.android.tools" d "r8" w "9.5.34" w "9.6.0-alpha18"
       object Build {
         val gradle = "com.android.tools.build" d "gradle" w "2.3.0" w "9.5.3" w "9.6.0-alpha08"
       }
@@ -1911,10 +1911,10 @@ object Org {
       val coroutines_test = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test" w "1.11.0"
       val coroutines_test_js = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-js" w "1.11.0"
       val coroutines_test_jvm = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-jvm" w "1.11.0"
-      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0"
-      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0"
-      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0"
-      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0"
+      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12578"
+      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12578"
+      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12578"
+      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12578"
       val datetime = "org.jetbrains.kotlinx" d "kotlinx-datetime" w "0.8.0-0.6.x-compat"
       val datetime_js = "org.jetbrains.kotlinx" d "kotlinx-datetime-js" w "0.8.0-0.6.x-compat"
       val datetime_jvm = "org.jetbrains.kotlinx" d "kotlinx-datetime-jvm" w "0.8.0-0.6.x-compat"
