@@ -1340,13 +1340,13 @@ object Com {
 }
 object Io {
   object Arrow_kt {
-    val arrow_core = "io.arrow-kt" d "arrow-core" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_fx_coroutines = "io.arrow-kt" d "arrow-fx-coroutines" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_fx_stm = "io.arrow-kt" d "arrow-fx-stm" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_optics = "io.arrow-kt" d "arrow-optics" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_optics_ksp_plugin = "io.arrow-kt" d "arrow-optics-ksp-plugin" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_optics_reflect = "io.arrow-kt" d "arrow-optics-reflect" w "2.3.0.1" w "2.4.0-alpha.3"
-    val arrow_stack = "io.arrow-kt" d "arrow-stack" w "2.3.0.1" w "2.4.0-alpha.3"
+    val arrow_core = "io.arrow-kt" d "arrow-core" w "2.4.0"
+    val arrow_fx_coroutines = "io.arrow-kt" d "arrow-fx-coroutines" w "2.4.0"
+    val arrow_fx_stm = "io.arrow-kt" d "arrow-fx-stm" w "2.4.0"
+    val arrow_optics = "io.arrow-kt" d "arrow-optics" w "2.4.0"
+    val arrow_optics_ksp_plugin = "io.arrow-kt" d "arrow-optics-ksp-plugin" w "2.4.0"
+    val arrow_optics_reflect = "io.arrow-kt" d "arrow-optics-reflect" w "2.4.0"
+    val arrow_stack = "io.arrow-kt" d "arrow-stack" w "2.4.0"
     object Analysis {
       object Kotlin {
         val io_arrow_kt_analysis_kotlin_gradle_plugin = "io.arrow-kt.analysis.kotlin" d "io.arrow-kt.analysis.kotlin.gradle.plugin" w "2.0.2" w "2.0.3-alpha.2"
@@ -1911,10 +1911,10 @@ object Org {
       val coroutines_test = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test" w "1.11.0"
       val coroutines_test_js = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-js" w "1.11.0"
       val coroutines_test_jvm = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-jvm" w "1.11.0"
-      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12663"
-      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12663"
-      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12663"
-      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12663"
+      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12665"
+      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12665"
+      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12665"
+      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12665"
       val datetime = "org.jetbrains.kotlinx" d "kotlinx-datetime" w "0.8.0-0.6.x-compat"
       val datetime_js = "org.jetbrains.kotlinx" d "kotlinx-datetime-js" w "0.8.0-0.6.x-compat"
       val datetime_jvm = "org.jetbrains.kotlinx" d "kotlinx-datetime-jvm" w "0.8.0-0.6.x-compat"
