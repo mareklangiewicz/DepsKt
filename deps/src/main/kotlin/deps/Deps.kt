@@ -294,11 +294,11 @@ object AndroidX {
     val autofill = "androidx.autofill" d "autofill" w "1.3.0"
   }
   object Benchmark {
-    val common = "androidx.benchmark" d "benchmark-common" w "1.5.0" w "1.6.0-alpha03"
-    val gradle_plugin = "androidx.benchmark" d "benchmark-gradle-plugin" w "1.5.0" w "1.6.0-alpha03"
-    val junit4 = "androidx.benchmark" d "benchmark-junit4" w "1.5.0" w "1.6.0-alpha03"
-    val macro = "androidx.benchmark" d "benchmark-macro" w "1.5.0" w "1.6.0-alpha03"
-    val macro_junit4 = "androidx.benchmark" d "benchmark-macro-junit4" w "1.5.0" w "1.6.0-alpha03"
+    val common = "androidx.benchmark" d "benchmark-common" w "1.5.0" w "1.6.0-alpha04"
+    val gradle_plugin = "androidx.benchmark" d "benchmark-gradle-plugin" w "1.5.0" w "1.6.0-alpha04"
+    val junit4 = "androidx.benchmark" d "benchmark-junit4" w "1.5.0" w "1.6.0-alpha04"
+    val macro = "androidx.benchmark" d "benchmark-macro" w "1.5.0" w "1.6.0-alpha04"
+    val macro_junit4 = "androidx.benchmark" d "benchmark-macro-junit4" w "1.5.0" w "1.6.0-alpha04"
   }
   object Biometric {
     val biometric = "androidx.biometric" d "biometric" w "1.4.0"
@@ -308,20 +308,20 @@ object AndroidX {
     val browser = "androidx.browser" d "browser" w "1.10.0"
   }
   object Camera {
-    val camera2 = "androidx.camera" d "camera-camera2" w "1.7.0"
-    val core = "androidx.camera" d "camera-core" w "1.7.0"
-    val extensions = "androidx.camera" d "camera-extensions" w "1.7.0"
-    val lifecycle = "androidx.camera" d "camera-lifecycle" w "1.7.0"
-    val mlkit_vision = "androidx.camera" d "camera-mlkit-vision" w "1.7.0"
-    val video = "androidx.camera" d "camera-video" w "1.7.0"
-    val view = "androidx.camera" d "camera-view" w "1.7.0"
+    val camera2 = "androidx.camera" d "camera-camera2" w "1.7.0" w "1.8.0-alpha01"
+    val core = "androidx.camera" d "camera-core" w "1.7.0" w "1.8.0-alpha01"
+    val extensions = "androidx.camera" d "camera-extensions" w "1.7.0" w "1.8.0-alpha01"
+    val lifecycle = "androidx.camera" d "camera-lifecycle" w "1.7.0" w "1.8.0-alpha01"
+    val mlkit_vision = "androidx.camera" d "camera-mlkit-vision" w "1.7.0" w "1.8.0-alpha01"
+    val video = "androidx.camera" d "camera-video" w "1.7.0" w "1.8.0-alpha01"
+    val view = "androidx.camera" d "camera-view" w "1.7.0" w "1.8.0-alpha01"
   }
   object Car {
     object App {
-      val app = "androidx.car.app" d "app" w "1.7.0" w "1.8.0-rc01" w "1.9.0-alpha03"
-      val automotive = "androidx.car.app" d "app-automotive" w "1.7.0" w "1.8.0-rc01" w "1.9.0-alpha03"
-      val projected = "androidx.car.app" d "app-projected" w "1.7.0" w "1.8.0-rc01" w "1.9.0-alpha03"
-      val testing = "androidx.car.app" d "app-testing" w "1.7.0" w "1.8.0-rc01" w "1.9.0-alpha03"
+      val app = "androidx.car.app" d "app" w "1.8.0" w "1.9.0-alpha04"
+      val automotive = "androidx.car.app" d "app-automotive" w "1.8.0" w "1.9.0-alpha04"
+      val projected = "androidx.car.app" d "app-projected" w "1.8.0" w "1.9.0-alpha04"
+      val testing = "androidx.car.app" d "app-testing" w "1.8.0" w "1.9.0-alpha04"
     }
   }
   object CardView {
@@ -334,51 +334,51 @@ object AndroidX {
   object Compose {
     val bom = "androidx.compose" d "compose-bom" w "2026.12.00"
     object Animation {
-      val animation = "androidx.compose.animation" d "animation" w "1.13.1" w "1.14.0-alpha02"
-      val core = "androidx.compose.animation" d "animation-core" w "1.13.1" w "1.14.0-alpha02"
-      val graphics = "androidx.compose.animation" d "animation-graphics" w "1.13.1" w "1.14.0-alpha02"
+      val animation = "androidx.compose.animation" d "animation" w "1.13.1" w "1.14.0-alpha03"
+      val core = "androidx.compose.animation" d "animation-core" w "1.13.1" w "1.14.0-alpha03"
+      val graphics = "androidx.compose.animation" d "animation-graphics" w "1.13.1" w "1.14.0-alpha03"
     }
     object Compiler {
       val compiler = "androidx.compose.compiler" d "compiler" w "1.5.15"
     }
     object Foundation {
-      val foundation = "androidx.compose.foundation" d "foundation" w "1.13.1" w "1.14.0-alpha02"
-      val layout = "androidx.compose.foundation" d "foundation-layout" w "1.13.1" w "1.14.0-alpha02"
+      val foundation = "androidx.compose.foundation" d "foundation" w "1.13.1" w "1.14.0-alpha03"
+      val layout = "androidx.compose.foundation" d "foundation-layout" w "1.13.1" w "1.14.0-alpha03"
     }
     object Material {
       val icons_core = "androidx.compose.material" d "material-icons-core" w "1.7.8"
       val icons_extended = "androidx.compose.material" d "material-icons-extended" w "1.7.8"
-      val material = "androidx.compose.material" d "material" w "1.13.1" w "1.14.0-alpha02"
-      val ripple = "androidx.compose.material" d "material-ripple" w "1.13.1" w "1.14.0-alpha02"
+      val material = "androidx.compose.material" d "material" w "1.13.1" w "1.14.0-alpha03"
+      val ripple = "androidx.compose.material" d "material-ripple" w "1.13.1" w "1.14.0-alpha03"
     }
     object Material3 {
-      val material3 = "androidx.compose.material3" d "material3" w "1.5.0" w "1.6.0-alpha02"
-      val window_size_class = "androidx.compose.material3" d "material3-window-size-class" w "1.5.0" w "1.6.0-alpha02"
+      val material3 = "androidx.compose.material3" d "material3" w "1.5.0" w "1.6.0-alpha03"
+      val window_size_class = "androidx.compose.material3" d "material3-window-size-class" w "1.5.0" w "1.6.0-alpha03"
     }
     object Runtime {
       val dispatch = "androidx.compose.runtime" d "runtime-dispatch" w "1.0.0-alpha12"
-      val livedata = "androidx.compose.runtime" d "runtime-livedata" w "1.13.1" w "1.14.0-alpha02"
-      val runtime = "androidx.compose.runtime" d "runtime" w "1.13.1" w "1.14.0-alpha02"
-      val rxjava2 = "androidx.compose.runtime" d "runtime-rxjava2" w "1.13.1" w "1.14.0-alpha02"
-      val rxjava3 = "androidx.compose.runtime" d "runtime-rxjava3" w "1.13.1" w "1.14.0-alpha02"
-      val saveable = "androidx.compose.runtime" d "runtime-saveable" w "1.13.1" w "1.14.0-alpha02"
-      val tracing = "androidx.compose.runtime" d "runtime-tracing" w "1.13.1" w "1.14.0-alpha02"
+      val livedata = "androidx.compose.runtime" d "runtime-livedata" w "1.13.1" w "1.14.0-alpha03"
+      val runtime = "androidx.compose.runtime" d "runtime" w "1.13.1" w "1.14.0-alpha03"
+      val rxjava2 = "androidx.compose.runtime" d "runtime-rxjava2" w "1.13.1" w "1.14.0-alpha03"
+      val rxjava3 = "androidx.compose.runtime" d "runtime-rxjava3" w "1.13.1" w "1.14.0-alpha03"
+      val saveable = "androidx.compose.runtime" d "runtime-saveable" w "1.13.1" w "1.14.0-alpha03"
+      val tracing = "androidx.compose.runtime" d "runtime-tracing" w "1.13.1" w "1.14.0-alpha03"
     }
     object Ui {
-      val geometry = "androidx.compose.ui" d "ui-geometry" w "1.13.1" w "1.14.0-alpha02"
-      val graphics = "androidx.compose.ui" d "ui-graphics" w "1.13.1" w "1.14.0-alpha02"
-      val test = "androidx.compose.ui" d "ui-test" w "1.13.1" w "1.14.0-alpha02"
-      val test_junit4 = "androidx.compose.ui" d "ui-test-junit4" w "1.13.1" w "1.14.0-alpha02"
-      val test_manifest = "androidx.compose.ui" d "ui-test-manifest" w "1.13.1" w "1.14.0-alpha02"
-      val text = "androidx.compose.ui" d "ui-text" w "1.13.1" w "1.14.0-alpha02"
-      val text_google_fonts = "androidx.compose.ui" d "ui-text-google-fonts" w "1.13.1" w "1.14.0-alpha02"
-      val tooling = "androidx.compose.ui" d "ui-tooling" w "1.13.1" w "1.14.0-alpha02"
-      val tooling_data = "androidx.compose.ui" d "ui-tooling-data" w "1.13.1" w "1.14.0-alpha02"
-      val tooling_preview = "androidx.compose.ui" d "ui-tooling-preview" w "1.13.1" w "1.14.0-alpha02"
-      val ui = "androidx.compose.ui" d "ui" w "1.13.1" w "1.14.0-alpha02"
-      val unit = "androidx.compose.ui" d "ui-unit" w "1.13.1" w "1.14.0-alpha02"
-      val util = "androidx.compose.ui" d "ui-util" w "1.13.1" w "1.14.0-alpha02"
-      val viewbinding = "androidx.compose.ui" d "ui-viewbinding" w "1.13.1" w "1.14.0-alpha02"
+      val geometry = "androidx.compose.ui" d "ui-geometry" w "1.13.1" w "1.14.0-alpha03"
+      val graphics = "androidx.compose.ui" d "ui-graphics" w "1.13.1" w "1.14.0-alpha03"
+      val test = "androidx.compose.ui" d "ui-test" w "1.13.1" w "1.14.0-alpha03"
+      val test_junit4 = "androidx.compose.ui" d "ui-test-junit4" w "1.13.1" w "1.14.0-alpha03"
+      val test_manifest = "androidx.compose.ui" d "ui-test-manifest" w "1.13.1" w "1.14.0-alpha03"
+      val text = "androidx.compose.ui" d "ui-text" w "1.13.1" w "1.14.0-alpha03"
+      val text_google_fonts = "androidx.compose.ui" d "ui-text-google-fonts" w "1.13.1" w "1.14.0-alpha03"
+      val tooling = "androidx.compose.ui" d "ui-tooling" w "1.13.1" w "1.14.0-alpha03"
+      val tooling_data = "androidx.compose.ui" d "ui-tooling-data" w "1.13.1" w "1.14.0-alpha03"
+      val tooling_preview = "androidx.compose.ui" d "ui-tooling-preview" w "1.13.1" w "1.14.0-alpha03"
+      val ui = "androidx.compose.ui" d "ui" w "1.13.1" w "1.14.0-alpha03"
+      val unit = "androidx.compose.ui" d "ui-unit" w "1.13.1" w "1.14.0-alpha03"
+      val util = "androidx.compose.ui" d "ui-util" w "1.13.1" w "1.14.0-alpha03"
+      val viewbinding = "androidx.compose.ui" d "ui-viewbinding" w "1.13.1" w "1.14.0-alpha03"
     }
   }
   object Concurrent {
@@ -393,14 +393,14 @@ object AndroidX {
     val contentpager = "androidx.contentpager" d "contentpager" w "1.0.0"
   }
   object CoordinatorLayout {
-    val coordinatorlayout = "androidx.coordinatorlayout" d "coordinatorlayout" w "1.3.0" w "1.4.0-rc01"
+    val coordinatorlayout = "androidx.coordinatorlayout" d "coordinatorlayout" w "1.4.0"
   }
   object Core {
     val animation = "androidx.core" d "core-animation" w "1.0.0"
     val animation_testing = "androidx.core" d "core-animation-testing" w "1.0.0"
-    val core = "androidx.core" d "core" w "1.19.1" w "1.20.0-rc01"
+    val core = "androidx.core" d "core" w "1.20.0"
     val google_shortcuts = "androidx.core" d "core-google-shortcuts" w "1.1.0" w "1.2.0-alpha01"
-    val ktx = "androidx.core" d "core-ktx" w "1.19.1" w "1.20.0-rc01"
+    val ktx = "androidx.core" d "core-ktx" w "1.20.0"
     val performance = "androidx.core" d "core-performance" w "1.0.0"
     val remoteviews = "androidx.core" d "core-remoteviews" w "1.1.0"
     val role = "androidx.core" d "core-role" w "1.1.0"
@@ -418,15 +418,15 @@ object AndroidX {
     val poolingcontainer = "androidx.customview" d "customview-poolingcontainer" w "1.1.0"
   }
   object DataStore {
-    val core = "androidx.datastore" d "datastore-core" w "1.3.0"
-    val core_okio = "androidx.datastore" d "datastore-core-okio" w "1.3.0"
-    val datastore = "androidx.datastore" d "datastore" w "1.3.0"
-    val preferences = "androidx.datastore" d "datastore-preferences" w "1.3.0"
-    val preferences_core = "androidx.datastore" d "datastore-preferences-core" w "1.3.0"
-    val preferences_rxjava2 = "androidx.datastore" d "datastore-preferences-rxJava2" w "1.3.0"
-    val preferences_rxjava3 = "androidx.datastore" d "datastore-preferences-rxJava3" w "1.3.0"
-    val rxjava2 = "androidx.datastore" d "datastore-rxJava2" w "1.3.0"
-    val rxjava3 = "androidx.datastore" d "datastore-rxJava3" w "1.3.0"
+    val core = "androidx.datastore" d "datastore-core" w "1.3.0" w "1.4.0-alpha01"
+    val core_okio = "androidx.datastore" d "datastore-core-okio" w "1.3.0" w "1.4.0-alpha01"
+    val datastore = "androidx.datastore" d "datastore" w "1.3.0" w "1.4.0-alpha01"
+    val preferences = "androidx.datastore" d "datastore-preferences" w "1.3.0" w "1.4.0-alpha01"
+    val preferences_core = "androidx.datastore" d "datastore-preferences-core" w "1.3.0" w "1.4.0-alpha01"
+    val preferences_rxjava2 = "androidx.datastore" d "datastore-preferences-rxJava2" w "1.3.0" w "1.4.0-alpha01"
+    val preferences_rxjava3 = "androidx.datastore" d "datastore-preferences-rxJava3" w "1.3.0" w "1.4.0-alpha01"
+    val rxjava2 = "androidx.datastore" d "datastore-rxJava2" w "1.3.0" w "1.4.0-alpha01"
+    val rxjava3 = "androidx.datastore" d "datastore-rxJava3" w "1.3.0" w "1.4.0-alpha01"
   }
   object DocumentFile {
     val documentfile = "androidx.documentfile" d "documentfile" w "1.1.0"
@@ -438,8 +438,8 @@ object AndroidX {
     val drawerlayout = "androidx.drawerlayout" d "drawerlayout" w "1.2.0"
   }
   object DynamicAnimation {
-    val dynamicanimation = "androidx.dynamicanimation" d "dynamicanimation" w "1.1.0" w "1.2.0-alpha01"
-    val ktx = "androidx.dynamicanimation" d "dynamicanimation-ktx" w "1.1.0" w "1.2.0-alpha01"
+    val dynamicanimation = "androidx.dynamicanimation" d "dynamicanimation" w "1.1.0" w "1.2.0-rc01"
+    val ktx = "androidx.dynamicanimation" d "dynamicanimation-ktx" w "1.1.0" w "1.2.0-rc01"
   }
   object Emoji {
     val appcompat = "androidx.emoji" d "emoji-appcompat" w "1.2.0"
@@ -453,21 +453,21 @@ object AndroidX {
     val views_helper = "androidx.emoji2" d "emoji2-views-helper" w "1.7.0"
   }
   object Enterprise {
-    val feedback = "androidx.enterprise" d "enterprise-feedback" w "1.1.0" w "1.2.0-beta01"
-    val feedback_testing = "androidx.enterprise" d "enterprise-feedback-testing" w "1.1.0" w "1.2.0-beta01"
+    val feedback = "androidx.enterprise" d "enterprise-feedback" w "1.1.0" w "1.2.0-rc01"
+    val feedback_testing = "androidx.enterprise" d "enterprise-feedback-testing" w "1.1.0" w "1.2.0-rc01"
   }
   object Exifinterface {
-    val exifinterface = "androidx.exifinterface" d "exifinterface" w "1.4.2" w "1.5.0-beta02"
+    val exifinterface = "androidx.exifinterface" d "exifinterface" w "1.4.2" w "1.5.0-beta03"
   }
   object Fragment {
-    val fragment = "androidx.fragment" d "fragment" w "1.9.1"
-    val ktx = "androidx.fragment" d "fragment-ktx" w "1.9.1"
-    val testing = "androidx.fragment" d "fragment-testing" w "1.9.1"
+    val fragment = "androidx.fragment" d "fragment" w "1.9.2"
+    val ktx = "androidx.fragment" d "fragment-ktx" w "1.9.2"
+    val testing = "androidx.fragment" d "fragment-testing" w "1.9.2"
   }
   object Games {
     val activity = "androidx.games" d "games-activity" w "4.4.2"
     val controller = "androidx.games" d "games-controller" w "2.0.2" w "2.3.0-alpha01"
-    val frame_pacing = "androidx.games" d "games-frame-pacing" w "2.1.3" w "2.3.0-alpha01"
+    val frame_pacing = "androidx.games" d "games-frame-pacing" w "2.1.3" w "2.3.0-beta01"
     val performance_tuner = "androidx.games" d "games-performance-tuner" w "2.0.0" w "2.3.0-alpha01"
     val text_input = "androidx.games" d "games-text-input" w "4.3.1"
   }
@@ -514,24 +514,24 @@ object AndroidX {
     val tab = "androidx.leanback" d "leanback-tab" w "1.1.0"
   }
   object Lifecycle {
-    val common = "androidx.lifecycle" d "lifecycle-common" w "2.11.1" w "2.12.0-alpha07"
-    val common_java8 = "androidx.lifecycle" d "lifecycle-common-java8" w "2.11.1" w "2.12.0-alpha07"
-    val compiler = "androidx.lifecycle" d "lifecycle-compiler" w "2.11.1" w "2.12.0-alpha07"
+    val common = "androidx.lifecycle" d "lifecycle-common" w "2.11.1" w "2.12.0-rc01"
+    val common_java8 = "androidx.lifecycle" d "lifecycle-common-java8" w "2.11.1" w "2.12.0-rc01"
+    val compiler = "androidx.lifecycle" d "lifecycle-compiler" w "2.11.1" w "2.12.0-rc01"
     val extensions = "androidx.lifecycle" d "lifecycle-extensions" w "2.2.0"
-    val livedata = "androidx.lifecycle" d "lifecycle-livedata" w "2.11.1" w "2.12.0-alpha07"
-    val livedata_ktx = "androidx.lifecycle" d "lifecycle-livedata-ktx" w "2.11.1" w "2.12.0-alpha07"
-    val process = "androidx.lifecycle" d "lifecycle-process" w "2.11.1" w "2.12.0-alpha07"
-    val reactivestreams = "androidx.lifecycle" d "lifecycle-reactivestreams" w "2.11.1" w "2.12.0-alpha07"
-    val reactivestreams_ktx = "androidx.lifecycle" d "lifecycle-reactivestreams-ktx" w "2.11.1" w "2.12.0-alpha07"
-    val runtime = "androidx.lifecycle" d "lifecycle-runtime" w "2.11.1" w "2.12.0-alpha07"
-    val runtime_compose = "androidx.lifecycle" d "lifecycle-runtime-compose" w "2.11.1" w "2.12.0-alpha07"
-    val runtime_ktx = "androidx.lifecycle" d "lifecycle-runtime-ktx" w "2.11.1" w "2.12.0-alpha07"
-    val runtime_testing = "androidx.lifecycle" d "lifecycle-runtime-testing" w "2.11.1" w "2.12.0-alpha07"
-    val service = "androidx.lifecycle" d "lifecycle-service" w "2.11.1" w "2.12.0-alpha07"
-    val viewmodel = "androidx.lifecycle" d "lifecycle-viewmodel" w "2.11.1" w "2.12.0-alpha07"
-    val viewmodel_compose = "androidx.lifecycle" d "lifecycle-viewmodel-compose" w "2.11.1" w "2.12.0-alpha07"
-    val viewmodel_ktx = "androidx.lifecycle" d "lifecycle-viewmodel-ktx" w "2.11.1" w "2.12.0-alpha07"
-    val viewmodel_savedstate = "androidx.lifecycle" d "lifecycle-viewmodel-savedstate" w "2.11.1" w "2.12.0-alpha07"
+    val livedata = "androidx.lifecycle" d "lifecycle-livedata" w "2.11.1" w "2.12.0-rc01"
+    val livedata_ktx = "androidx.lifecycle" d "lifecycle-livedata-ktx" w "2.11.1" w "2.12.0-rc01"
+    val process = "androidx.lifecycle" d "lifecycle-process" w "2.11.1" w "2.12.0-rc01"
+    val reactivestreams = "androidx.lifecycle" d "lifecycle-reactivestreams" w "2.11.1" w "2.12.0-rc01"
+    val reactivestreams_ktx = "androidx.lifecycle" d "lifecycle-reactivestreams-ktx" w "2.11.1" w "2.12.0-rc01"
+    val runtime = "androidx.lifecycle" d "lifecycle-runtime" w "2.11.1" w "2.12.0-rc01"
+    val runtime_compose = "androidx.lifecycle" d "lifecycle-runtime-compose" w "2.11.1" w "2.12.0-rc01"
+    val runtime_ktx = "androidx.lifecycle" d "lifecycle-runtime-ktx" w "2.11.1" w "2.12.0-rc01"
+    val runtime_testing = "androidx.lifecycle" d "lifecycle-runtime-testing" w "2.11.1" w "2.12.0-rc01"
+    val service = "androidx.lifecycle" d "lifecycle-service" w "2.11.1" w "2.12.0-rc01"
+    val viewmodel = "androidx.lifecycle" d "lifecycle-viewmodel" w "2.11.1" w "2.12.0-rc01"
+    val viewmodel_compose = "androidx.lifecycle" d "lifecycle-viewmodel-compose" w "2.11.1" w "2.12.0-rc01"
+    val viewmodel_ktx = "androidx.lifecycle" d "lifecycle-viewmodel-ktx" w "2.11.1" w "2.12.0-rc01"
+    val viewmodel_savedstate = "androidx.lifecycle" d "lifecycle-viewmodel-savedstate" w "2.11.1" w "2.12.0-rc01"
   }
   object Loader {
     val loader = "androidx.loader" d "loader" w "1.2.0"
@@ -573,7 +573,7 @@ object AndroidX {
     val ui_leanback = "androidx.media3" d "media3-ui-leanback" w "1.11.1" w "1.12.0-rc01"
   }
   object MediaRouter {
-    val mediarouter = "androidx.mediarouter" d "mediarouter" w "1.9.0"
+    val mediarouter = "androidx.mediarouter" d "mediarouter" w "1.9.1"
   }
   object Metrics {
     val performance = "androidx.metrics" d "metrics-performance" w "1.0.0"
@@ -617,8 +617,8 @@ object AndroidX {
     val percentlayout = "androidx.percentlayout" d "percentlayout" w "1.0.0"
   }
   object Preference {
-    val ktx = "androidx.preference" d "preference-ktx" w "1.2.1" w "1.3.0-alpha01"
-    val preference = "androidx.preference" d "preference" w "1.2.1" w "1.3.0-alpha01"
+    val ktx = "androidx.preference" d "preference-ktx" w "1.2.1" w "1.3.0-rc01"
+    val preference = "androidx.preference" d "preference" w "1.2.1" w "1.3.0-rc01"
   }
   object Print {
     val print = "androidx.print" d "print" w "1.1.0"
@@ -649,8 +649,8 @@ object AndroidX {
     val testing = "androidx.room" d "room-testing" w "2.8.5"
   }
   object Savedstate {
-    val ktx = "androidx.savedstate" d "savedstate-ktx" w "1.5.0" w "1.6.0-alpha07"
-    val savedstate = "androidx.savedstate" d "savedstate" w "1.5.0" w "1.6.0-alpha07"
+    val ktx = "androidx.savedstate" d "savedstate-ktx" w "1.5.0" w "1.6.0-rc01"
+    val savedstate = "androidx.savedstate" d "savedstate" w "1.5.0" w "1.6.0-rc01"
   }
   object Security {
     val app_authenticator = "androidx.security" d "security-app-authenticator" w "1.0.0"
@@ -720,13 +720,13 @@ object AndroidX {
     val textclassifier = "androidx.textclassifier" d "textclassifier" w "1.0.0-alpha04"
   }
   object Tracing {
-    val ktx = "androidx.tracing" d "tracing-ktx" w "2.0.5" w "2.1.0-alpha01"
+    val ktx = "androidx.tracing" d "tracing-ktx" w "2.0.5" w "2.1.0-alpha02"
     val perfetto = "androidx.tracing" d "tracing-perfetto" w "1.0.1"
-    val tracing = "androidx.tracing" d "tracing" w "2.0.5" w "2.1.0-alpha01"
+    val tracing = "androidx.tracing" d "tracing" w "2.0.5" w "2.1.0-alpha02"
   }
   object Transition {
-    val ktx = "androidx.transition" d "transition-ktx" w "1.7.2" w "1.8.0-alpha01"
-    val transition = "androidx.transition" d "transition" w "1.7.2" w "1.8.0-alpha01"
+    val ktx = "androidx.transition" d "transition-ktx" w "1.7.2" w "1.8.0-rc01"
+    val transition = "androidx.transition" d "transition" w "1.7.2" w "1.8.0-rc01"
   }
   object Tv {
     val foundation = "androidx.tv" d "tv-foundation" w "1.0.0"
@@ -757,9 +757,9 @@ object AndroidX {
     val remote_interactions = "androidx.wear" d "wear-remote-interactions" w "1.2.0" w "1.3.0-rc01"
     val wear = "androidx.wear" d "wear" w "1.4.0"
     object Compose {
-      val foundation = "androidx.wear.compose" d "compose-foundation" w "1.7.2" w "1.8.0-alpha05"
-      val material = "androidx.wear.compose" d "compose-material" w "1.7.2" w "1.8.0-alpha05"
-      val navigation = "androidx.wear.compose" d "compose-navigation" w "1.7.2" w "1.8.0-alpha05"
+      val foundation = "androidx.wear.compose" d "compose-foundation" w "1.7.2" w "1.8.0-beta01"
+      val material = "androidx.wear.compose" d "compose-material" w "1.7.2" w "1.8.0-beta01"
+      val navigation = "androidx.wear.compose" d "compose-navigation" w "1.7.2" w "1.8.0-beta01"
     }
     object Tiles {
       val material = "androidx.wear.tiles" d "tiles-material" w "1.6.2"
@@ -776,14 +776,14 @@ object AndroidX {
     }
   }
   object WebKit {
-    val webkit = "androidx.webkit" d "webkit" w "1.18.0" w "1.19.0-alpha03"
+    val webkit = "androidx.webkit" d "webkit" w "1.18.0" w "1.19.0-alpha04"
   }
   object Window {
-    val java = "androidx.window" d "window-java" w "1.5.1" w "1.6.0-alpha05"
-    val rxjava2 = "androidx.window" d "window-rxjava2" w "1.5.1" w "1.6.0-alpha05"
-    val rxjava3 = "androidx.window" d "window-rxjava3" w "1.5.1" w "1.6.0-alpha05"
-    val testing = "androidx.window" d "window-testing" w "1.5.1" w "1.6.0-alpha05"
-    val window = "androidx.window" d "window" w "1.5.1" w "1.6.0-alpha05"
+    val java = "androidx.window" d "window-java" w "1.5.1" w "1.6.0-alpha06"
+    val rxjava2 = "androidx.window" d "window-rxjava2" w "1.5.1" w "1.6.0-alpha06"
+    val rxjava3 = "androidx.window" d "window-rxjava3" w "1.5.1" w "1.6.0-alpha06"
+    val testing = "androidx.window" d "window-testing" w "1.5.1" w "1.6.0-alpha06"
+    val window = "androidx.window" d "window" w "1.5.1" w "1.6.0-alpha06"
   }
   object Work {
     val gcm = "androidx.work" d "work-gcm" w "2.12.0"
@@ -840,7 +840,7 @@ object Com {
     }
     object Tools {
       val desugar_jdk_libs = "com.android.tools" d "desugar_jdk_libs" w "2.1.5"
-      val r8 = "com.android.tools" d "r8" w "9.6.3" w "9.7.0-alpha02"
+      val r8 = "com.android.tools" d "r8" w "9.6.3" w "9.7.0-alpha03"
       object Build {
         val gradle = "com.android.tools.build" d "gradle" w "2.3.0" w "9.5.3" w "9.6.0-rc01"
       }
@@ -1332,9 +1332,9 @@ object Com {
       val sqljs_driver = "com.squareup.sqldelight" d "sqljs-driver" w "1.5.5"
     }
     object Wire {
-      val gradle_plugin = "com.squareup.wire" d "wire-gradle-plugin" w "7.2.2" w "8.0.0-alpha03"
-      val grpc_client = "com.squareup.wire" d "wire-grpc-client" w "7.2.2" w "8.0.0-alpha03"
-      val runtime = "com.squareup.wire" d "wire-runtime" w "7.2.2" w "8.0.0-alpha03"
+      val gradle_plugin = "com.squareup.wire" d "wire-gradle-plugin" w "7.2.2" w "8.0.0-alpha04"
+      val grpc_client = "com.squareup.wire" d "wire-grpc-client" w "7.2.2" w "8.0.0-alpha04"
+      val runtime = "com.squareup.wire" d "wire-runtime" w "7.2.2" w "8.0.0-alpha04"
     }
   }
 }
@@ -1459,92 +1459,92 @@ object Io {
     }
   }
   object Ktor {
-    val client_android = "io.ktor" d "ktor-client-android" w "3.6.2"
-    val client_apache = "io.ktor" d "ktor-client-apache" w "3.6.2"
-    val client_auth = "io.ktor" d "ktor-client-auth" w "3.6.2"
-    val client_cio = "io.ktor" d "ktor-client-cio" w "3.6.2"
-    val client_content_negotiation = "io.ktor" d "ktor-client-content-negotiation" w "3.6.2"
+    val client_android = "io.ktor" d "ktor-client-android" w "3.6.3"
+    val client_apache = "io.ktor" d "ktor-client-apache" w "3.6.3"
+    val client_auth = "io.ktor" d "ktor-client-auth" w "3.6.3"
+    val client_cio = "io.ktor" d "ktor-client-cio" w "3.6.3"
+    val client_content_negotiation = "io.ktor" d "ktor-client-content-negotiation" w "3.6.3"
     val client_content_negotiation_tests = "io.ktor" d "ktor-client-content-negotiation-tests" w "3.0.3"
-    val client_core = "io.ktor" d "ktor-client-core" w "3.6.2"
-    val client_curl = "io.ktor" d "ktor-client-curl" w "3.6.2"
-    val client_darwin = "io.ktor" d "ktor-client-darwin" w "3.6.2"
-    val client_encoding = "io.ktor" d "ktor-client-encoding" w "3.6.2"
-    val client_gson = "io.ktor" d "ktor-client-gson" w "3.6.2"
-    val client_jackson = "io.ktor" d "ktor-client-jackson" w "3.6.2"
-    val client_java = "io.ktor" d "ktor-client-java" w "3.6.2"
-    val client_jetty = "io.ktor" d "ktor-client-jetty" w "3.6.2"
-    val client_json = "io.ktor" d "ktor-client-json" w "3.6.2"
+    val client_core = "io.ktor" d "ktor-client-core" w "3.6.3"
+    val client_curl = "io.ktor" d "ktor-client-curl" w "3.6.3"
+    val client_darwin = "io.ktor" d "ktor-client-darwin" w "3.6.3"
+    val client_encoding = "io.ktor" d "ktor-client-encoding" w "3.6.3"
+    val client_gson = "io.ktor" d "ktor-client-gson" w "3.6.3"
+    val client_jackson = "io.ktor" d "ktor-client-jackson" w "3.6.3"
+    val client_java = "io.ktor" d "ktor-client-java" w "3.6.3"
+    val client_jetty = "io.ktor" d "ktor-client-jetty" w "3.6.3"
+    val client_json = "io.ktor" d "ktor-client-json" w "3.6.3"
     val client_json_tests = "io.ktor" d "ktor-client-json-tests" w "2.3.13"
-    val client_logging = "io.ktor" d "ktor-client-logging" w "3.6.2"
-    val client_mock = "io.ktor" d "ktor-client-mock" w "3.6.2"
-    val client_okhttp = "io.ktor" d "ktor-client-okhttp" w "3.6.2"
-    val client_resources = "io.ktor" d "ktor-client-resources" w "3.6.2"
-    val client_serialization = "io.ktor" d "ktor-client-serialization" w "3.6.2"
+    val client_logging = "io.ktor" d "ktor-client-logging" w "3.6.3"
+    val client_mock = "io.ktor" d "ktor-client-mock" w "3.6.3"
+    val client_okhttp = "io.ktor" d "ktor-client-okhttp" w "3.6.3"
+    val client_resources = "io.ktor" d "ktor-client-resources" w "3.6.3"
+    val client_serialization = "io.ktor" d "ktor-client-serialization" w "3.6.3"
     val client_tests = "io.ktor" d "ktor-client-tests" w "3.0.3"
-    val events = "io.ktor" d "ktor-events" w "3.6.2"
-    val http = "io.ktor" d "ktor-http" w "3.6.2"
-    val http_cio = "io.ktor" d "ktor-http-cio" w "3.6.2"
-    val io = "io.ktor" d "ktor-io" w "3.6.2"
-    val network = "io.ktor" d "ktor-network" w "3.6.2"
-    val network_tls = "io.ktor" d "ktor-network-tls" w "3.6.2"
-    val network_tls_certificates = "io.ktor" d "ktor-network-tls-certificates" w "3.6.2"
-    val resources = "io.ktor" d "ktor-resources" w "3.6.2"
-    val serialization = "io.ktor" d "ktor-serialization" w "3.6.2"
-    val serialization_gson = "io.ktor" d "ktor-serialization-gson" w "3.6.2"
-    val serialization_jackson = "io.ktor" d "ktor-serialization-jackson" w "3.6.2"
-    val serialization_kotlinx = "io.ktor" d "ktor-serialization-kotlinx" w "3.6.2"
-    val serialization_kotlinx_cbor = "io.ktor" d "ktor-serialization-kotlinx-cbor" w "3.6.2"
-    val serialization_kotlinx_json = "io.ktor" d "ktor-serialization-kotlinx-json" w "3.6.2"
+    val events = "io.ktor" d "ktor-events" w "3.6.3"
+    val http = "io.ktor" d "ktor-http" w "3.6.3"
+    val http_cio = "io.ktor" d "ktor-http-cio" w "3.6.3"
+    val io = "io.ktor" d "ktor-io" w "3.6.3"
+    val network = "io.ktor" d "ktor-network" w "3.6.3"
+    val network_tls = "io.ktor" d "ktor-network-tls" w "3.6.3"
+    val network_tls_certificates = "io.ktor" d "ktor-network-tls-certificates" w "3.6.3"
+    val resources = "io.ktor" d "ktor-resources" w "3.6.3"
+    val serialization = "io.ktor" d "ktor-serialization" w "3.6.3"
+    val serialization_gson = "io.ktor" d "ktor-serialization-gson" w "3.6.3"
+    val serialization_jackson = "io.ktor" d "ktor-serialization-jackson" w "3.6.3"
+    val serialization_kotlinx = "io.ktor" d "ktor-serialization-kotlinx" w "3.6.3"
+    val serialization_kotlinx_cbor = "io.ktor" d "ktor-serialization-kotlinx-cbor" w "3.6.3"
+    val serialization_kotlinx_json = "io.ktor" d "ktor-serialization-kotlinx-json" w "3.6.3"
     val serialization_kotlinx_tests = "io.ktor" d "ktor-serialization-kotlinx-tests" w "3.1.1"
-    val serialization_kotlinx_xml = "io.ktor" d "ktor-serialization-kotlinx-xml" w "3.6.2"
-    val server = "io.ktor" d "ktor-server" w "3.6.2"
-    val server_auth = "io.ktor" d "ktor-server-auth" w "3.6.2"
-    val server_auth_jwt = "io.ktor" d "ktor-server-auth-jwt" w "3.6.2"
-    val server_auth_ldap = "io.ktor" d "ktor-server-auth-ldap" w "3.6.2"
-    val server_auto_head_response = "io.ktor" d "ktor-server-auto-head-response" w "3.6.2"
-    val server_caching_headers = "io.ktor" d "ktor-server-caching-headers" w "3.6.2"
-    val server_call_id = "io.ktor" d "ktor-server-call-id" w "3.6.2"
-    val server_call_logging = "io.ktor" d "ktor-server-call-logging" w "3.6.2"
-    val server_cio = "io.ktor" d "ktor-server-cio" w "3.6.2"
-    val server_compression = "io.ktor" d "ktor-server-compression" w "3.6.2"
-    val server_conditional_headers = "io.ktor" d "ktor-server-conditional-headers" w "3.6.2"
-    val server_content_negotiation = "io.ktor" d "ktor-server-content-negotiation" w "3.6.2"
-    val server_core = "io.ktor" d "ktor-server-core" w "3.6.2"
-    val server_cors = "io.ktor" d "ktor-server-cors" w "3.6.2"
-    val server_data_conversion = "io.ktor" d "ktor-server-data-conversion" w "3.6.2"
-    val server_default_headers = "io.ktor" d "ktor-server-default-headers" w "3.6.2"
-    val server_double_receive = "io.ktor" d "ktor-server-double-receive" w "3.6.2"
-    val server_forwarded_header = "io.ktor" d "ktor-server-forwarded-header" w "3.6.2"
-    val server_freemarker = "io.ktor" d "ktor-server-freemarker" w "3.6.2"
-    val server_host_common = "io.ktor" d "ktor-server-host-common" w "3.6.2"
-    val server_hsts = "io.ktor" d "ktor-server-hsts" w "3.6.2"
-    val server_html_builder = "io.ktor" d "ktor-server-html-builder" w "3.6.2"
-    val server_http_redirect = "io.ktor" d "ktor-server-http-redirect" w "3.6.2"
-    val server_jetty = "io.ktor" d "ktor-server-jetty" w "3.6.2"
-    val server_jte = "io.ktor" d "ktor-server-jte" w "3.6.2"
+    val serialization_kotlinx_xml = "io.ktor" d "ktor-serialization-kotlinx-xml" w "3.6.3"
+    val server = "io.ktor" d "ktor-server" w "3.6.3"
+    val server_auth = "io.ktor" d "ktor-server-auth" w "3.6.3"
+    val server_auth_jwt = "io.ktor" d "ktor-server-auth-jwt" w "3.6.3"
+    val server_auth_ldap = "io.ktor" d "ktor-server-auth-ldap" w "3.6.3"
+    val server_auto_head_response = "io.ktor" d "ktor-server-auto-head-response" w "3.6.3"
+    val server_caching_headers = "io.ktor" d "ktor-server-caching-headers" w "3.6.3"
+    val server_call_id = "io.ktor" d "ktor-server-call-id" w "3.6.3"
+    val server_call_logging = "io.ktor" d "ktor-server-call-logging" w "3.6.3"
+    val server_cio = "io.ktor" d "ktor-server-cio" w "3.6.3"
+    val server_compression = "io.ktor" d "ktor-server-compression" w "3.6.3"
+    val server_conditional_headers = "io.ktor" d "ktor-server-conditional-headers" w "3.6.3"
+    val server_content_negotiation = "io.ktor" d "ktor-server-content-negotiation" w "3.6.3"
+    val server_core = "io.ktor" d "ktor-server-core" w "3.6.3"
+    val server_cors = "io.ktor" d "ktor-server-cors" w "3.6.3"
+    val server_data_conversion = "io.ktor" d "ktor-server-data-conversion" w "3.6.3"
+    val server_default_headers = "io.ktor" d "ktor-server-default-headers" w "3.6.3"
+    val server_double_receive = "io.ktor" d "ktor-server-double-receive" w "3.6.3"
+    val server_forwarded_header = "io.ktor" d "ktor-server-forwarded-header" w "3.6.3"
+    val server_freemarker = "io.ktor" d "ktor-server-freemarker" w "3.6.3"
+    val server_host_common = "io.ktor" d "ktor-server-host-common" w "3.6.3"
+    val server_hsts = "io.ktor" d "ktor-server-hsts" w "3.6.3"
+    val server_html_builder = "io.ktor" d "ktor-server-html-builder" w "3.6.3"
+    val server_http_redirect = "io.ktor" d "ktor-server-http-redirect" w "3.6.3"
+    val server_jetty = "io.ktor" d "ktor-server-jetty" w "3.6.3"
+    val server_jte = "io.ktor" d "ktor-server-jte" w "3.6.3"
     val server_locations = "io.ktor" d "ktor-server-locations" w "2.3.13"
-    val server_method_override = "io.ktor" d "ktor-server-method-override" w "3.6.2"
-    val server_metrics = "io.ktor" d "ktor-server-metrics" w "3.6.2"
-    val server_metrics_micrometer = "io.ktor" d "ktor-server-metrics-micrometer" w "3.6.2"
-    val server_mustache = "io.ktor" d "ktor-server-mustache" w "3.6.2"
-    val server_netty = "io.ktor" d "ktor-server-netty" w "3.6.2"
-    val server_partial_content = "io.ktor" d "ktor-server-partial-content" w "3.6.2"
-    val server_pebble = "io.ktor" d "ktor-server-pebble" w "3.6.2"
-    val server_resources = "io.ktor" d "ktor-server-resources" w "3.6.2"
-    val server_servlet = "io.ktor" d "ktor-server-servlet" w "3.6.2"
-    val server_sessions = "io.ktor" d "ktor-server-sessions" w "3.6.2"
-    val server_status_pages = "io.ktor" d "ktor-server-status-pages" w "3.6.2"
-    val server_test_host = "io.ktor" d "ktor-server-test-host" w "3.6.2"
+    val server_method_override = "io.ktor" d "ktor-server-method-override" w "3.6.3"
+    val server_metrics = "io.ktor" d "ktor-server-metrics" w "3.6.3"
+    val server_metrics_micrometer = "io.ktor" d "ktor-server-metrics-micrometer" w "3.6.3"
+    val server_mustache = "io.ktor" d "ktor-server-mustache" w "3.6.3"
+    val server_netty = "io.ktor" d "ktor-server-netty" w "3.6.3"
+    val server_partial_content = "io.ktor" d "ktor-server-partial-content" w "3.6.3"
+    val server_pebble = "io.ktor" d "ktor-server-pebble" w "3.6.3"
+    val server_resources = "io.ktor" d "ktor-server-resources" w "3.6.3"
+    val server_servlet = "io.ktor" d "ktor-server-servlet" w "3.6.3"
+    val server_sessions = "io.ktor" d "ktor-server-sessions" w "3.6.3"
+    val server_status_pages = "io.ktor" d "ktor-server-status-pages" w "3.6.3"
+    val server_test_host = "io.ktor" d "ktor-server-test-host" w "3.6.3"
     val server_test_suites = "io.ktor" d "ktor-server-test-suites" w "2.3.13" w "3.0.0-beta-2"
-    val server_thymeleaf = "io.ktor" d "ktor-server-thymeleaf" w "3.6.2"
-    val server_tomcat = "io.ktor" d "ktor-server-tomcat" w "3.6.2"
-    val server_velocity = "io.ktor" d "ktor-server-velocity" w "3.6.2"
-    val server_webjars = "io.ktor" d "ktor-server-webjars" w "3.6.2"
-    val server_websockets = "io.ktor" d "ktor-server-websockets" w "3.6.2"
-    val test_dispatcher = "io.ktor" d "ktor-test-dispatcher" w "3.6.2"
-    val utils = "io.ktor" d "ktor-utils" w "3.6.2"
-    val websocket_serialization = "io.ktor" d "ktor-websocket-serialization" w "3.6.2"
-    val websockets = "io.ktor" d "ktor-websockets" w "3.6.2"
+    val server_thymeleaf = "io.ktor" d "ktor-server-thymeleaf" w "3.6.3"
+    val server_tomcat = "io.ktor" d "ktor-server-tomcat" w "3.6.3"
+    val server_velocity = "io.ktor" d "ktor-server-velocity" w "3.6.3"
+    val server_webjars = "io.ktor" d "ktor-server-webjars" w "3.6.3"
+    val server_websockets = "io.ktor" d "ktor-server-websockets" w "3.6.3"
+    val test_dispatcher = "io.ktor" d "ktor-test-dispatcher" w "3.6.3"
+    val utils = "io.ktor" d "ktor-utils" w "3.6.3"
+    val websocket_serialization = "io.ktor" d "ktor-websocket-serialization" w "3.6.3"
+    val websockets = "io.ktor" d "ktor-websockets" w "3.6.3"
   }
   object MockK {
     val android = "io.mockk" d "mockk-android" w "1.14.13"
@@ -1728,7 +1728,7 @@ object Org {
     }
     object Compose {
       val full = "org.jetbrains.compose" d "compose-full" w "1.13.0"
-      val gradle_plugin = "org.jetbrains.compose" d "compose-gradle-plugin" w "1.13.0"
+      val gradle_plugin = "org.jetbrains.compose" d "compose-gradle-plugin" w "1.13.0" w "1.14.0-alpha01"
       val preview_rpc = "org.jetbrains.compose" d "preview-rpc" w "1.13.0"
       val preview_runtime_desktop = "org.jetbrains.compose" d "compose-preview-runtime-desktop"
       object Animation {
@@ -1911,10 +1911,10 @@ object Org {
       val coroutines_test = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test" w "1.11.0"
       val coroutines_test_js = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-js" w "1.11.0"
       val coroutines_test_jvm = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-jvm" w "1.11.0"
-      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12665"
-      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12665"
-      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12665"
-      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12665"
+      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12666"
+      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12666"
+      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12666"
+      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12666"
       val datetime = "org.jetbrains.kotlinx" d "kotlinx-datetime" w "0.8.0-0.6.x-compat"
       val datetime_js = "org.jetbrains.kotlinx" d "kotlinx-datetime-js" w "0.8.0-0.6.x-compat"
       val datetime_jvm = "org.jetbrains.kotlinx" d "kotlinx-datetime-jvm" w "0.8.0-0.6.x-compat"
@@ -1933,7 +1933,7 @@ object Org {
       val lincheck = "org.jetbrains.kotlinx" d "lincheck" w "2.39"
       val lincheck_jvm = "org.jetbrains.kotlinx" d "lincheck-jvm" w "2.39"
       val multik_api = "org.jetbrains.kotlinx" d "multik-api" w "0.1.1"
-      val multik_default = "org.jetbrains.kotlinx" d "multik-default" w "0.3.1"
+      val multik_default = "org.jetbrains.kotlinx" d "multik-default" w "0.4.0"
       val multik_jvm = "org.jetbrains.kotlinx" d "multik-jvm" w "0.1.1"
       val multik_native = "org.jetbrains.kotlinx" d "multik-native" w "0.1.1"
       val nodejs = "org.jetbrains.kotlinx" d "kotlinx-nodejs"
