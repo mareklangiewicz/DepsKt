@@ -56,16 +56,16 @@ object Vers {
    * Compose Multiplatform Gradle Plugin
    * [gradle portal](https://plugins.gradle.org/plugin/org.jetbrains.compose)
    * [github](https://github.com/JetBrains/compose-multiplatform/releases)
-   * [maven runtime](https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/runtime/)
-   * [maven runtime](https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/runtime/runtime/)
-   * [maven ui-js](https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/ui/ui-js/)
+   * [maven runtime](https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/runtime/)
+   * [maven runtime](https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/runtime/runtime/)
+   * [maven ui-js](https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/ui/ui-js/)
    */
   val ComposeJb = ComposeJbBeta
   // Check with not only template-full but also uwidgets, before updating.
   // Before update: Make sure not only plugin is already published, but other artifacts too (like ui-js).
   // https://github.com/JetBrains/compose-multiplatform/releases
-  // https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/runtime/runtime/
-  // https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/ui/ui-js/
+  // https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/runtime/runtime/
+  // https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/ui/ui-js/
 
 
   /** Selected ComposeAndroid version. Should always be kept compatible with the selected Kotlin version. */
@@ -161,7 +161,7 @@ object Vers {
    * - [plugins gradle deps settings](https://plugins.gradle.org/plugin/pl.mareklangiewicz.deps.settings)
    * - [plugins gradle search mareklangiewicz](https://plugins.gradle.org/search?term=pl.mareklangiewicz)
    */
-  val DepsPlug = Ver(0, 4, 74) // also sync it in ../../../../../settings.gradle.kts
+  val DepsPlug = Ver(0, 4, 75) // also sync it in ../../../../../settings.gradle.kts
   // TODO use sourcefun to make sure it's always synced with myLibInfo(version)
 
   // SourceFunPlug is GONE: SourceFun moved into this repo as the :sourcefun sibling, so the plugin

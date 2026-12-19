@@ -21,7 +21,7 @@ import pl.mareklangiewicz.defaults.*
  * to reach through: the repo settings arrive directly.
  *
  * The context parameter is `reposSettings`, NOT `repos`, on purpose. This body calls
- * `maven(repos.kotlinx)`, where `repos` is a top-level DepsKt object; a context parameter named
+ * `maven(repos.composeJbDev)`, where `repos` is a top-level DepsKt object; a context parameter named
  * `repos` would take that name and break those calls. Worth remembering alongside probe 1 — a
  * context parameter does not shadow an extension RECEIVER, but it does occupy its own name.
  */
@@ -32,8 +32,7 @@ fun RepositoryHandler.addRepos() = with(reposSettings) {
   if (withMavenCentral) mavenCentral()
   if (withGradle) gradlePluginPortal()
   if (withGoogle) google()
-  if (withKotlinx) maven(repos.kotlinx)
-  if (withKotlinxHtml) maven(repos.kotlinxHtml)
+  // withKotlinx and withKotlinxHtml add nothing: their hosts are dead, the artifacts are on Maven Central.
   if (withComposeJbDev) maven(repos.composeJbDev)
   if (withKtorEap) maven(repos.ktorEap)
   if (withJitpack) maven(repos.jitpack)

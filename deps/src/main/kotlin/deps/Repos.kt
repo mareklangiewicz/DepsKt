@@ -12,14 +12,18 @@ object Repos {
 
   val sonatypeOssNexus = URI("https://s01.oss.sonatype.org/service/local/")
 
-  val ktorEap = URI("https://maven.pkg.jetbrains.space/public/p/ktor/eap")
+  // maven.pkg.jetbrains.space is gone (host no longer resolves); packages.jetbrains.team replaced it.
+  val ktorEap = URI("https://packages.jetbrains.team/maven/p/ktor/eap")
+
+  @Deprecated("Dead host. kotlinx-html is on Maven Central.")
   val kotlinxHtml = URI("https://maven.pkg.jetbrains.space/public/p/kotlinx-html/maven")
 
-  val composeJbDev = URI("https://maven.pkg.jetbrains.space/public/p/compose/dev")
+  val composeJbDev = URI("https://packages.jetbrains.team/maven/p/cmp/dev")
 
   val jitpack = URI("https://jitpack.io")
 
+  @Deprecated("Dead host (bintray). The kotlinx libraries are on Maven Central.")
   val kotlinx = URI("https://kotlin.bintray.com/kotlinx")
 
-  val kotlinxSpaceDev = URI("https://maven.pkg.jetbrains.space/kotlin/p/kotlin/dev/")
+  val kotlinxSpaceDev = URI("https://packages.jetbrains.team/maven/p/kt/dev")
 }

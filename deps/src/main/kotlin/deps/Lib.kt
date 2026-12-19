@@ -197,7 +197,9 @@ data class LibRepos(
   val withMavenCentral: Boolean = true,
   val withGradle: Boolean = false,
   val withGoogle: Boolean = true,
-  val withKotlinx: Boolean = true,
+  /** No effect in the templates: the bintray repo is dead, and the kotlinx libraries are on Maven Central. */
+  val withKotlinx: Boolean = false,
+  /** No effect in the templates: that repo is dead, and kotlinx-html is on Maven Central. */
   val withKotlinxHtml: Boolean = false,
   val withComposeJbDev: Boolean = false,
   val withKtorEap: Boolean = false,
