@@ -52,6 +52,9 @@ val myLib = gradle.extLib
 // pl.mareklangiewicz.deps on them.
 defaultGroupAndVerAndDescription(myLib)
 
+// BasicDepsKtTest checks it against Vers.DepsPlug, which has to name the same version.
+tasks.withType<Test>().configureEach { systemProperty("deps.buildVersion", myLib.info.version.str) }
+
 kotlin {
   jvmToolchain(23)
 }

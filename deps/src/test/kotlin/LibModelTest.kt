@@ -2,10 +2,10 @@ import kotlin.test.*
 import pl.mareklangiewicz.deps.*
 
 /**
- * The [Lib] sibling model: its factory, its two derivations, and the defaults they produce.
+ * The [Lib] sibling model: its factory, its derivation, and the defaults they produce.
  *
  * These started as an equivalence harness against the nested `LibDetails`, which was the control
- * while both models coexisted. The nested model is gone, so the derivations are now the spec and
+ * while both models coexisted. The nested model is gone, so the derivation is now the spec and
  * the expected values are written down here instead of computed from a second implementation.
  *
  * See `docs/design/lib-details-denesting.md`.
@@ -14,7 +14,7 @@ class LibModelTest {
 
   private val info = myLibInfo(name = "SomeLib", description = "desc", version = Ver(1, 2, 3))
 
-  /** The 8 combinations of the inputs both derivations read. */
+  /** The 8 combinations of the inputs the derivation reads. */
   private val flagCombos: List<LibFlags> = listOf(true, false).flatMap { withJvm ->
     listOf(true, false).flatMap { withJs ->
       listOf(true, false).map { withTestJUnit4 ->
@@ -54,26 +54,12 @@ class LibModelTest {
     }
   }
 
+  /** The derivation must actually VARY with its inputs, or the assertions above prove little. */
   @Test
-  fun defaultLibReposTracksWithKotlinxHtmlAndNothingElse() {
-    for (withKotlinxHtml in listOf(true, false)) {
-      val flags = LibFlags(withKotlinxHtml = withKotlinxHtml)
-      assertEquals(LibRepos(withKotlinxHtml = withKotlinxHtml, withComposeJbDev = false), defaultLibRepos(flags))
-    }
-    // and it reads nothing else: the other flags must not move it
-    for (flags in flagCombos) assertEquals(LibRepos(withKotlinxHtml = false, withComposeJbDev = false), defaultLibRepos(flags))
-  }
-
-  /** The derivations must actually VARY with their inputs, or the assertions above prove little. */
-  @Test
-  fun derivationsDependOnTheirInputs() {
+  fun derivationDependsOnItsInputs() {
     assertNotEquals(
       defaultLibCompose(LibFlags(withJvm = true, withJs = true)),
       defaultLibCompose(LibFlags(withJvm = false, withJs = false)),
-    )
-    assertNotEquals(
-      defaultLibRepos(LibFlags(withKotlinxHtml = true)),
-      defaultLibRepos(LibFlags(withKotlinxHtml = false)),
     )
   }
 
@@ -88,12 +74,12 @@ class LibModelTest {
     assertEquals(explicit, lib(info, withAndro = false, andro = explicit).andro)
   }
 
-  /** The factory must apply the derivations, not LibCompose/LibRepos' bare constructor defaults. */
+  /** The factory must apply the derivation, not LibCompose's bare constructor defaults. */
   @Test
-  fun factoryBuildsItsSiblingsWithTheDerivations() {
+  fun factoryBuildsItsSiblingsWithTheDerivation() {
     val flags = LibFlags(withJvm = false, withJs = false, withKotlinxHtml = true)
     val built = lib(info, flags, withAndro = true)
-    assertEquals(Lib(info, flags, defaultLibRepos(flags), defaultLibCompose(flags), LibAndro()), built)
+    assertEquals(Lib(info, flags, LibRepos(), defaultLibCompose(flags), LibAndro()), built)
     assertNotEquals(LibCompose(), built.compose, "control: the derivation is not the bare default here")
   }
 

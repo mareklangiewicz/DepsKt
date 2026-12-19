@@ -15,6 +15,11 @@ class BasicDepsKtTest {
     println("repos.composeJbDev == ${repos.composeJbDev}")
   }
 
+  /** The published settings plugin hands consumers templatefun and sourcefun at [Vers.DepsPlug]. */
+  @Test
+  fun depsPlugIsTheVersionOfThisBuild() =
+    assertEquals(System.getProperty("deps.buildVersion"), vers.DepsPlug.str, "Vers.DepsPlug vs settings.gradle.kts")
+
   @Test
   fun getLastVer() {
     val dep = Dep("org.jetbrains.compose", "compose-gradle-plugin", listOf(Ver("1.6.11"), Ver("1.6.20-dev1673")))

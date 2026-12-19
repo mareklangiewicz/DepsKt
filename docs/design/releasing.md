@@ -27,7 +27,8 @@ Around the publish there is a fixed order, because several literals in this repo
 a version that is ALREADY published:
 
 1. Bump the two synced sources — `Vers.DepsPlug` and `settings.gradle.kts`'s `extLib` version.
-   They point at each other in comments; there is no single source of truth yet.
+   They point at each other in comments; there is no single source of truth yet, but
+   `BasicDepsKtTest` fails when they differ.
 2. Commit, push, let CI go green.
 3. `publishPlugins`.
 4. Only then bump the deliberately-lagging `deps.settings` literals: `settings.gradle.kts` and

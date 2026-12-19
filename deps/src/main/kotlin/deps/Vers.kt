@@ -162,7 +162,7 @@ object Vers {
    * - [plugins gradle search mareklangiewicz](https://plugins.gradle.org/search?term=pl.mareklangiewicz)
    */
   val DepsPlug = Ver(0, 4, 75) // also sync it in ../../../../../settings.gradle.kts
-  // TODO use sourcefun to make sure it's always synced with myLibInfo(version)
+  // BasicDepsKtTest fails when it differs from that version.
 
   // SourceFunPlug is GONE: SourceFun moved into this repo as the :sourcefun sibling, so the plugin
   // ships from the same build as :deps and :templatefun and shares [DepsPlug]. The jump 0.4.31 ->

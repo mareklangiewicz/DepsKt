@@ -18,11 +18,14 @@ class LibAdjustmentTest {
    *
    * `withJs = true` is stated rather than defaulted: the control below flips it to false and needs
    * that to be a real change. It used to ride on LibFlags' default, which is now false.
+   *
+   * `repos` is not the default one for the same reason: rebuilding from flags alone would lose it.
    */
   private val base: Lib = lib(
     info = myLibInfo(name = "SomeLib", description = "desc", version = Ver(1, 2, 3)),
     flags = LibFlags(withJs = true),
     withAndro = true,
+    repos = LibRepos(withJitpack = true),
   )
 
   /**

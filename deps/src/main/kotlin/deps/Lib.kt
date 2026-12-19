@@ -185,7 +185,7 @@ data class LibPublish(
   }
 }
 
-/** Repository options. See [defaultLibRepos] for the one flag they take from [LibFlags]. */
+/** Repository options. */
 data class LibRepos(
   /**
    * It's a huge footgun! If REALLY needed, then do it manually with strict repository content filter.
@@ -197,10 +197,6 @@ data class LibRepos(
   val withMavenCentral: Boolean = true,
   val withGradle: Boolean = false,
   val withGoogle: Boolean = true,
-  /** No effect in the templates: the bintray repo is dead, and the kotlinx libraries are on Maven Central. */
-  val withKotlinx: Boolean = false,
-  /** No effect in the templates: that repo is dead, and kotlinx-html is on Maven Central. */
-  val withKotlinxHtml: Boolean = false,
   val withComposeJbDev: Boolean = false,
   val withKtorEap: Boolean = false,
   val withJitpack: Boolean = false,
@@ -235,14 +231,8 @@ fun defaultLibCompose(flags: LibFlags): LibCompose = with(flags) {
   )
 }
 
-/** The second derivation: [LibRepos.withKotlinxHtml] tracks [LibFlags.withKotlinxHtml]. */
-fun defaultLibRepos(flags: LibFlags): LibRepos = LibRepos(
-  withKotlinxHtml = flags.withKotlinxHtml,
-  withComposeJbDev = false,
-)
-
 /**
- * Assembles the sibling set, applying the derivations above for whatever is not given explicitly.
+ * Assembles the sibling set, applying the derivation above for whatever is not given explicitly.
  *
  * [withCompose] / [withAndro] say whether those siblings EXIST at all.
  */
@@ -251,13 +241,13 @@ fun lib(
   flags: LibFlags = LibFlags(),
   withCompose: Boolean = true,
   withAndro: Boolean = false,
-  repos: LibRepos? = null,
+  repos: LibRepos = LibRepos(),
   compose: LibCompose? = null,
   andro: LibAndro? = null,
 ): Lib = Lib(
   info = info,
   flags = flags,
-  repos = repos ?: defaultLibRepos(flags),
+  repos = repos,
   compose = compose ?: defaultLibCompose(flags).takeIf { withCompose },
   andro = andro ?: LibAndro().takeIf { withAndro },
 )

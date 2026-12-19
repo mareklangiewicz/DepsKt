@@ -32,7 +32,6 @@ fun RepositoryHandler.addRepos() = with(reposSettings) {
   if (withMavenCentral) mavenCentral()
   if (withGradle) gradlePluginPortal()
   if (withGoogle) google()
-  // withKotlinx and withKotlinxHtml add nothing: their hosts are dead, the artifacts are on Maven Central.
   if (withComposeJbDev) maven(repos.composeJbDev)
   if (withKtorEap) maven(repos.ktorEap)
   if (withJitpack) maven(repos.jitpack)
