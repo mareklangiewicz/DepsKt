@@ -129,8 +129,8 @@ typealias Langiewicz = Pl.MarekLangiewicz
  * - [github](https://github.com/JetBrains/compose-multiplatform)
  * - [github releases](https://github.com/JetBrains/compose-multiplatform/releases)
  * - [github changelog](https://github.com/JetBrains/compose-multiplatform/blob/master/CHANGELOG.md)
- * - [maven space](https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/)
- * - [maven space plugin](https://maven.pkg.jetbrains.space/public/p/compose/dev/org/jetbrains/compose/compose-gradle-plugin/)
+ * - [maven space](https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/)
+ * - [maven space plugin](https://packages.jetbrains.team/maven/p/cmp/dev/org/jetbrains/compose/compose-gradle-plugin/)
  */
 typealias Compose = Org.JetBrains.Compose
 
@@ -239,7 +239,7 @@ val AndroLinks: Nothing get() = error("Dont' use AndroLinks in code. It's only f
  * - [junit4 releases](https://github.com/junit-team/junit4/releases)
  * - [junit5 jupiter releases](https://github.com/junit-team/junit5/releases)
  * - [google truth releases](https://github.com/google/truth/releases)
- * - [ktor maven space](https://maven.pkg.jetbrains.space/public/p/ktor/eap/io/ktor/ktor/)
+ * - [ktor maven space](https://packages.jetbrains.team/maven/p/ktor/eap/io/ktor/ktor/)
  * - [ktor github](https://github.com/ktorio/ktor)
  * - [ktor github](https://github.com/ktorio/ktor)
  * - [ktor github](https://github.com/ktorio/ktor)
