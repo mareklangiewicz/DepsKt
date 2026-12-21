@@ -144,8 +144,9 @@ data class LibAndro(
  * publications and Maven Central tasks nobody asked for: `withCentralPublish` used to live on
  * [LibFlags], the one object modules routinely clone.
  *
- * So this type is passed as an argument to a `defaultBuildTemplateFor*` entry point, and **absence
- * means the module is not published at all**. A module that publishes says so, at the module.
+ * Pass this to a `defaultBuildTemplateFor*` entry point to enable publishing. With null the
+ * template skips publishing setup. Omit explicit publishing plugins too, since they can
+ * create Maven publications independently.
  * Presence alone means LOCAL: publications exist and `publishToMavenLocal` works. [toCentral] is the
  * only switch that uploads anywhere. There is deliberately no `toLocal`: it would make
  * `LibPublish(toLocal = false)` a second spelling of `null`, and Central needs the very

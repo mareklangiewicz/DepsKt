@@ -163,31 +163,18 @@ fun Project.defaultPublishing(info: LibInfo, publish: LibPublish): Unit = contex
 }
 
 /**
- * The one place that decides whether a module publishes, shared by every `defaultBuildTemplateFor*`
- * entry point.
- *
- * [publish] is the ONLY statement of intent. The vanniktech plugin is plumbing: it is REQUIRED BY a
- * [LibPublish] (an error without it), but applying it alone grants nothing -- such a module is simply
- * not published. That lets shared plugins {} regions carry the plugin unconditionally, so one
- * region fits a module that publishes and one that does not.
- *
- * Until 0.4.65 the plugin without a [LibPublish] was ALSO an error: a tripwire for the 0.4.63
- * migration, catching a module that used to publish via the plugin and forgot to opt in. Dropped
- * because it forced per-module text into synced regions, and because the dangerous half of that
- * migration already fails loudly on its own: `LibFlags.withCentralPublish` no longer exists, so a
- * repo that published to Central does not compile until it passes LibPublish(toCentral = true).
+ * A non-null [LibPublish] opts into publishing. Applying the plugin here is idempotent for
+ * scripts that still request it explicitly (for example, to use generated DSL accessors).
+ * Omit that request on unpublished modules: the plugin itself can create Maven publications.
  */
 context(info: LibInfo)
 fun Project.defaultPublishingOrNot(publish: LibPublish?, moduleKind: String) {
-  val hasPlugin = plugins.hasPlugin("com.vanniktech.maven.publish")
-  when {
-    publish != null && !hasPlugin -> error(
-      "$moduleKind $name: publish = LibPublish(..) was given, but the " +
-        "com.vanniktech.maven.publish plugin is not applied. Add plugs.VannikPublish to plugins {}."
-    )
-    publish != null -> context(publish) { defaultPublishing() }
-    else -> logger.info("$moduleKind $name: not published.")
+  if (publish == null) {
+    logger.info("$moduleKind $name: skipping publishing configuration.")
+    return
   }
+  pluginManager.apply("com.vanniktech.maven.publish")
+  context(publish) { defaultPublishing() }
 }
 
 // endregion [[Kotlin Module Build Template]]
