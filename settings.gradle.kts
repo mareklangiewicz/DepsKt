@@ -57,7 +57,7 @@ gradle.extLib = lib(
     group = "pl.mareklangiewicz.deps", // important non default ...deps group (as accepted on gradle portal)
     description = "Updated dependencies for typical java/kotlin/android projects (with IDE support).",
     githubUrl = "https://github.com/mareklangiewicz/DepsKt",
-    version = Ver(0, 4, 77), // also sync it in ./deps/src/main/kotlin/deps/Vers.kt
+    version = Ver(0, 4, 78), // also sync it in ./deps/src/main/kotlin/deps/Vers.kt
     // BasicDepsKtTest fails when it differs from Vers.DepsPlug.
     // https://plugins.gradle.org/search?term=pl.mareklangiewicz
   ),
