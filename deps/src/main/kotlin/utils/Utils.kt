@@ -182,7 +182,6 @@ fun Project.propertiesTryOverride(vararg names: String) {
       continue
     }
     // From now on we don't skip but throw (we expect supported format)
-    logger.debug("Overriding property: $name=$prop")
     check(parts[1] == "file") { "Unsupported value format" }
     val content = when (parts[2]) {
       "full" -> file(parts[3]).readText()
@@ -197,7 +196,6 @@ fun Project.propertiesTryOverride(vararg names: String) {
       else -> error("Unknown override specifier")
     }
     setProperty(name, content)
-    logger.debug("Overridden. New value length: ${content.length} hash: ${content.hashCode()}")
   }
 }
 
