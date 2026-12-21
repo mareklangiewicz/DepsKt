@@ -200,26 +200,19 @@ fun Project.propertiesTryOverride(vararg names: String) {
 }
 
 /**
- * VannikPublish ver 0.33.0 introduced bug for my libraries:
- *   Execution failed for task ':signPluginMavenPublication'.
- *     Cannot perform signing task ':signPluginMavenPublication' because it has no configured signatory
- * I figured out it's this change:
- * https://github.com/vanniktech/gradle-maven-publish-plugin/commit/0096c4c25b417ffde5f8b04397ebee942e75bd2a
- * It tries to read signing credentials with gradleProperty(..) and use it in useInMemoryPgpKeys(...)
- * I guess the actual issue is that project.gradleProperty is broken in many ways in gradle.
- * https://github.com/gradle/gradle/issues/24491
- * https://github.com/gradle/gradle/issues/23572
- * https://github.com/gradle/gradle/issues/20354 (generally what a mess is it all)
- * So this function adds a workaround (configuring in memory signing stuff the old way with findProperty)
- * So this should use signing properties overridden by [propertiesTryOverride] (which should be called first).
+ * Call after Vanniktech's signAllPublications(). It already configures in-memory signing
+ * from providers.gradleProperty. Project overrides (including [propertiesTryOverride])
+ * can change what findProperty sees without changing those providers.
  */
 fun Project.signAllPublicationsFixSignatoryIfFound() {
-  val signing = project.extensions.getByType(SigningExtension::class.java)
-  val inMemoryKey = findProperty("signingInMemoryKey")?.toString() ?: run {
-    logger.debug("Skipping signAllPublicationsFixSignatoryIfFound: no signingInMemoryKey.")
-    return
-  }
-  val inMemoryKeyId = findProperty("signingInMemoryKeyId")?.toString()
-  val inMemoryKeyPassword = findProperty("signingInMemoryKeyPassword")?.toString()
-  signing.useInMemoryPgpKeys(inMemoryKeyId, inMemoryKey, inMemoryKeyPassword)
+  val key = findProperty("signingInMemoryKey")?.toString() ?: return
+  val keyId = findProperty("signingInMemoryKeyId")?.toString()
+  val password = findProperty("signingInMemoryKeyPassword")?.toString()
+  if (
+    key == providers.gradleProperty("signingInMemoryKey").orNull &&
+    keyId == providers.gradleProperty("signingInMemoryKeyId").orNull &&
+    password == providers.gradleProperty("signingInMemoryKeyPassword").orNull
+  ) return
+
+  extensions.getByType(SigningExtension::class.java).useInMemoryPgpKeys(keyId, key, password)
 }
