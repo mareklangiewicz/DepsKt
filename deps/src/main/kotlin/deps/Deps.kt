@@ -1077,10 +1077,10 @@ object Com {
     }
     object Maps {
       object Android {
-        val maps_compose = "com.google.maps.android" d "maps-compose" w "10.0.0"
+        val maps_compose = "com.google.maps.android" d "maps-compose" w "10.1.0"
         val maps_ktx = "com.google.maps.android" d "maps-ktx" w "6.4.1"
         val maps_rx = "com.google.maps.android" d "maps-rx" w "1.0.1"
-        val maps_utils = "com.google.maps.android" d "android-maps-utils" w "8.0.0"
+        val maps_utils = "com.google.maps.android" d "android-maps-utils" w "8.1.0"
         val maps_utils_ktx = "com.google.maps.android" d "maps-utils-ktx" w "6.4.1"
       }
     }
@@ -1911,10 +1911,10 @@ object Org {
       val coroutines_test = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test" w "1.11.0" w "1.12.0-rc01"
       val coroutines_test_js = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-js" w "1.11.0" w "1.12.0-rc01"
       val coroutines_test_jvm = "org.jetbrains.kotlinx" d "kotlinx-coroutines-test-jvm" w "1.11.0" w "1.12.0-rc01"
-      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12717"
-      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12717"
-      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12717"
-      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12717"
+      val dataframe = "org.jetbrains.kotlinx" d "dataframe" w "1.0.0" w "1.0.1-dev-12720"
+      val dataframe_arrow = "org.jetbrains.kotlinx" d "dataframe-arrow" w "1.0.0" w "1.0.1-dev-12720"
+      val dataframe_core = "org.jetbrains.kotlinx" d "dataframe-core" w "1.0.0" w "1.0.1-dev-12720"
+      val dataframe_excel = "org.jetbrains.kotlinx" d "dataframe-excel" w "1.0.0" w "1.0.1-dev-12720"
       val datetime = "org.jetbrains.kotlinx" d "kotlinx-datetime" w "0.9.1-0.6.x-compat"
       val datetime_js = "org.jetbrains.kotlinx" d "kotlinx-datetime-js" w "0.9.1-0.6.x-compat"
       val datetime_jvm = "org.jetbrains.kotlinx" d "kotlinx-datetime-jvm" w "0.9.1-0.6.x-compat"
