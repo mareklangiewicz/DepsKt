@@ -1585,7 +1585,7 @@ object Io {
     }
     object RxJava3 {
       val rxandroid = "io.reactivex.rxjava3" d "rxandroid" w "3.0.2"
-      val rxjava = "io.reactivex.rxjava3" d "rxjava" w "3.1.12" w "3.1.13-RC2"
+      val rxjava = "io.reactivex.rxjava3" d "rxjava" w "3.1.12" w "3.1.13-RC3"
       val rxkotlin = "io.reactivex.rxjava3" d "rxkotlin" w "3.0.1"
     }
   }
