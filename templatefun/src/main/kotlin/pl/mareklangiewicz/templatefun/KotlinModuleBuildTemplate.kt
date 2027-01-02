@@ -4,6 +4,7 @@ import org.gradle.api.*
 import org.gradle.api.artifacts.*
 import org.gradle.api.artifacts.dsl.*
 import org.gradle.api.publish.maven.*
+import org.gradle.api.publish.maven.tasks.*
 import org.gradle.api.tasks.*
 import org.gradle.api.tasks.testing.*
 import org.gradle.kotlin.dsl.*
@@ -143,7 +144,10 @@ fun MavenPom.defaultPOM(pomName: String? = null, pomDescription: String? = null)
 context(info: LibInfo, publish: LibPublish)
 fun Project.defaultPublishing() = extensions.configure<MavenPublishBaseExtension> {
   propertiesTryOverride("signingInMemoryKey", "signingInMemoryKeyPassword", "mavenCentralPassword")
-  if (publish.toCentral) publishToMavenCentral(automaticRelease = false)
+  if (publish.toCentral) {
+    publishToMavenCentral(automaticRelease = false)
+    checkReleaseTagBeforeCentral(info.version)
+  }
   signAllPublications()
   signAllPublicationsFixSignatoryIfFound()
   coordinates(
@@ -152,6 +156,25 @@ fun Project.defaultPublishing() = extensions.configure<MavenPublishBaseExtension
     version = info.version.str,
   )
   pom { defaultPOM(publish.pomName, publish.pomDescription) }
+}
+
+/**
+ * No upload to Maven Central can start from a GitHub runner unless the pushed tag is `v` + [version].
+ * A wrong tag would otherwise publish a version nobody asked for, and Central versions are permanent.
+ * GITHUB_REF is always set on a runner. Without it this is a local publish, which has no tag.
+ */
+private fun Project.checkReleaseTagBeforeCentral(version: Ver) {
+  val expected = "refs/tags/v${version.str}"
+  val ref = providers.environmentVariable("GITHUB_REF")
+  val checkReleaseTag = tasks.register("checkReleaseTag") {
+    description = "Fails on a GitHub runner if the pushed tag does not match the version."
+    doLast {
+      check(ref.orNull == null || ref.orNull == expected) { "Expected release ref $expected, got ${ref.orNull}" }
+    }
+  }
+  tasks.withType<PublishToMavenRepository>().configureEach {
+    if (name.endsWith("ToMavenCentralRepository")) dependsOn(checkReleaseTag)
+  }
 }
 
 /**
