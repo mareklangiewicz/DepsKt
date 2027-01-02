@@ -1,3 +1,5 @@
+import pl.mareklangiewicz.utils.extLib
+
 // The root project is an empty aggregator on purpose: :deps, :templatefun and :sourcefun are siblings.
 // Nothing is published from here. See docs/design/lib-details-denesting.md.
 //
@@ -39,4 +41,18 @@ buildscript {
 
 plugins {
   plug(plugs.KotlinJvm) apply false
+}
+
+// The version comes from gradle.extLib, because this root has none of its own (see above).
+// GITHUB_REF is always set on a GitHub runner. Without it this is a local publish, which has no tag.
+val checkReleaseTag = tasks.register("checkReleaseTag") {
+  val expected = "refs/tags/v${gradle.extLib.info.version.str}"
+  val ref = providers.environmentVariable("GITHUB_REF")
+  doLast {
+    check(ref.orNull == null || ref.orNull == expected) { "Expected release ref $expected, got ${ref.orNull}" }
+  }
+}
+
+subprojects {
+  tasks.matching { it.name == "publishPlugins" }.configureEach { dependsOn(checkReleaseTag) }
 }
