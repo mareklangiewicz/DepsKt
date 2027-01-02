@@ -1,6 +1,6 @@
 # How DepsKt is released
 
-Status: **decided 2027-01-02, first used for 0.4.80 or later.** A `v*.*.*` tag makes GitHub publish the plugins to the
+Status: **decided 2027-01-02, first used for 0.4.80.** A `v*.*.*` tag makes GitHub publish the plugins to the
 Gradle Plugin Portal, which is the only place these artifacts exist. Up to 0.4.79 releases were published from Marek's
 machine. That still works, as a fallback.
 
